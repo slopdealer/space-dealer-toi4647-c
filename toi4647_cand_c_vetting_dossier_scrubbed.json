@@ -1,0 +1,6258 @@
+{
+  "name": "TOI-4647_cand_c",
+  "tic": 303204165,
+  "input": {
+    "period_d": 3.293051,
+    "t0_bjd_tdb": 2459449.84971,
+    "dur_h": 2.47,
+    "depth_ppm": 245.0
+  },
+  "started_utc": "2026-12-06T03:41:24Z",
+  "evidence_channels": {
+    "gaia_cone": "live DR4 (15 rows)"
+  },
+  "catalog": {
+    "tois_on_target": [
+      {
+        "toi": "4647.01",
+        "disp": "PC",
+        "t0_bjd": 2459451.542506,
+        "period_d": 8.8346147,
+        "dur_h": 3.0143987,
+        "depth_ppm": 646.0966072,
+        "rp_re": 2.5385619,
+        "st_rad": 0.968041,
+        "st_teff": 5991.0,
+        "st_tmag": 9.59055,
+        "ra": 5.246066,
+        "dec": 12.324003
+      },
+      {
+        "toi": "4647.02",
+        "disp": "PC",
+        "t0_bjd": 2459451.391313,
+        "period_d": 11.0696104,
+        "dur_h": 3.1681143,
+        "depth_ppm": 591.1055416,
+        "rp_re": 2.5924247,
+        "st_rad": 0.968041,
+        "st_teff": 5991.0,
+        "st_tmag": 9.59055,
+        "ra": 5.246066,
+        "dec": 12.324003
+      }
+    ],
+    "masked_other_planets": [
+      {
+        "toi": "4647.01",
+        "disp": "PC",
+        "t0_bjd": 2459451.542506,
+        "period_d": 8.8346147,
+        "dur_h": 3.0143987,
+        "depth_ppm": 646.0966072,
+        "rp_re": 2.5385619,
+        "st_rad": 0.968041,
+        "st_teff": 5991.0,
+        "st_tmag": 9.59055,
+        "ra": 5.246066,
+        "dec": 12.324003
+      },
+      {
+        "toi": "4647.02",
+        "disp": "PC",
+        "t0_bjd": 2459451.391313,
+        "period_d": 11.0696104,
+        "dur_h": 3.1681143,
+        "depth_ppm": 591.1055416,
+        "rp_re": 2.5924247,
+        "st_rad": 0.968041,
+        "st_teff": 5991.0,
+        "st_tmag": 9.59055,
+        "ra": 5.246066,
+        "dec": 12.324003
+      }
+    ],
+    "candidate_matches_existing_toi": []
+  },
+  "exofop": {
+    "status": "ok",
+    "tic": 303204165,
+    "raw_json_filename": "exofop_tic_303204165.json",
+    "raw_json_sha256": "0bf8be54c7c04760a458739880cf545fd9bcfc8c08e63f84087f4dff71ac218d",
+    "basic_info": {
+      "tic_id": "303204165",
+      "star_names": "TIC 303204165, 2MASS J00205903+1219258, APASS 40461887, Gaia DR2 2755335049254816000, Gaia DR3 2755335049255477504, TOI-4647, TYC 0599-00156-1, UCAC4 512-000595, WISE J002059.04+121926.2",
+      "confirmed_planets": "",
+      "k2_campaign": "",
+      "tic_contamination_ratio": "0.001704"
+    },
+    "coordinates": {
+      "ra": "5.2460663078224297",
+      "dec": "+12.3240030620093",
+      "galactic_long": "111.3487",
+      "galactic_lat": "-49.86171",
+      "ecliptic_long": "9.732014",
+      "ecliptic_lat": "9.223937",
+      "pm_ra": "21.8934",
+      "pm_ra_error": ".430115",
+      "pm_dec": "31.3438",
+      "pm_dec_error": ".111827"
+    },
+    "tois": {
+      "n": 2,
+      "head": [
+        {
+          "toi": "TOI 4647.01",
+          "ctoi": "TIC 303204165.01",
+          "discovery": "TESS",
+          "pri_m": "2",
+          "pri_1a": "4",
+          "pri_1b": "2",
+          "pri_2": "2",
+          "pri_3": "4",
+          "pri_4": "4",
+          "pri_5": "4",
+          "editpri": "TOI 4647.01",
+          "esm": "3.4",
+          "tsm": "47.2",
+          "predicted_mass": "7",
+          "predicted_rv": "2",
+          "disp_tess": "PC",
+          "disp_tfop": "PC",
+          "editdisp": "TOI 4647.01",
+          "signal": "1",
+          "source": "spoc-s01-s72-b0A-PC",
+          "sector": "42,43,57,70",
+          "notes": "potential multi near 5:4 resonance; possible TTVs",
+          "date": "2025-07-31 12:59:22",
+          "toidate1": "2021-12-03",
+          "toidate2": "2024-11-18"
+        },
+        {
+          "toi": "TOI 4647.02",
+          "ctoi": "TIC 303204165.02",
+          "discovery": "TESS",
+          "pri_m": "2",
+          "pri_1a": "4",
+          "pri_1b": "2",
+          "pri_2": "2",
+          "pri_3": "4",
+          "pri_4": "4",
+          "pri_5": "4",
+          "editpri": "TOI 4647.02",
+          "esm": "3",
+          "tsm": "44.9",
+          "predicted_mass": "7.25",
+          "predicted_rv": "2",
+          "disp_tess": "PC",
+          "disp_tfop": "PC",
+          "editdisp": "TOI 4647.02",
+          "signal": "2",
+          "source": "spoc-s01-s72-b0A-PC",
+          "sector": "42,43,57,70",
+          "notes": "potential multi; some asymmetry in transit shape; near 5:4 resonance",
+          "date": "2025-07-31 12:59:22",
+          "toidate1": "2023-05-18",
+          "toidate2": "2024-11-18"
+        }
+      ]
+    },
+    "ctois": {
+      "n": 0,
+      "head": []
+    },
+    "stellar_parameters": {
+      "n": 5,
+      "head": [
+        {
+          "prov": "tic",
+          "prov_title": "TESS Input Catalog Stellar Parameters",
+          "prov_num": "1"
+        },
+        {
+          "tel": "",
+          "inst": "",
+          "teff": "5991",
+          "teff_e": "128.907",
+          "logg": "4.50886",
+          "logg_e": "0.0797627",
+          "srad": "0.968041",
+          "srad_e": "0.0469849",
+          "logr": "",
+          "logr_e": "",
+          "sindex": "",
+          "sindex_e": "",
+          "halpha": "",
+          "halpha_e": "",
+          "vsini": "",
+          "vsini_e": "",
+          "rotper": "",
+          "rotper_e": "",
+          "met": null,
+          "met_e": null,
+          "mass": "1.103",
+          "mass_e": "0.140423",
+          "dens": 1.714405,
+          "dens_e": 0.375757,
+          "lum": "1.087627",
+          "lum_e": "0.0588104",
+          "otime": "",
+          "otime_e": "",
+          "rv": "",
+          "rv_e": "",
+          "dist": "117.411",
+          "dist_e": "1.8135",
+          "age": "",
+          "age_e": "",
+          "snr": "",
+          "snr_e": "",
+          "fitq": "",
+          "snotes": "TIC v8.2",
+          "sdate": "2019-04-15",
+          "suser": "TESS project",
+          "sgroup": "",
+          "stag": ""
+        },
+        {
+          "prov": "toi",
+          "prov_title": "TESS Object of Interest (TESS Project) Stellar Parameters",
+          "prov_num": "1"
+        },
+        {
+          "tel": "",
+          "inst": "",
+          "teff": "5991",
+          "teff_e": "128.907",
+          "logg": "4.50886",
+          "logg_e": null,
+          "srad": "0.968041002750397",
+          "srad_e": "0.0469849",
+          "logr": "",
+          "logr_e": "",
+          "sindex": "",
+          "sindex_e": "",
+          "halpha": "",
+          "halpha_e": "",
+          "vsini": "",
+          "vsini_e": "",
+          "rotper": "",
+          "rotper_e": "",
+          "met": "",
+          "met_e": "",
+          "mass": "",
+          "mass_e": "",
+          "dens": "",
+          "dens_e": "",
+          "lum": "",
+          "lum_e": "",
+          "otime": "",
+          "otime_e": "",
+          "rv": "",
+          "rv_e": "",
+          "dist": "",
+          "dist_e": "",
+          "age": "",
+          "age_e": "",
+          "snr": "",
+          "snr_e": "",
+          "fitq": "",
+          "snotes": "TOI 4647",
+          "sdate": "2024-11-18 16:02:01",
+          "suser": "TESS project",
+          "sgroup": "",
+          "stag": ""
+        },
+        {
+          "prov": "stellar",
+          "prov_title": "Stellar Parameters (User uploaded)",
+          "prov_num": "2"
+        }
+      ]
+    },
+    "stellar_companions": {
+      "n": 0,
+      "head": []
+    },
+    "magnitudes": {
+      "n": 11,
+      "head": [
+        {
+          "band": "TESS",
+          "value": "9.59055",
+          "value_e": "0.006",
+          "mnotes": "TIC v8.2",
+          "mdate": "2019-04-15",
+          "muser": "TESS project",
+          "mgroup": "",
+          "mtag": "",
+          "mtabname": "tmag"
+        },
+        {
+          "band": "B",
+          "value": "10.689",
+          "value_e": "0.071",
+          "mnotes": "TIC v8.2",
+          "mdate": "2019-04-15",
+          "muser": "TESS project",
+          "mgroup": "",
+          "mtag": "",
+          "mtabname": "bmag"
+        },
+        {
+          "band": "V",
+          "value": "10.067",
+          "value_e": "0.005",
+          "mnotes": "TIC v8.2",
+          "mdate": "2019-04-15",
+          "muser": "TESS project",
+          "mgroup": "",
+          "mtag": "",
+          "mtabname": "vmag"
+        },
+        {
+          "band": "Gaia",
+          "value": "10.0078",
+          "value_e": "0.000392",
+          "mnotes": "TIC v8.2",
+          "mdate": "2019-04-15",
+          "muser": "TESS project",
+          "mgroup": "",
+          "mtag": "",
+          "mtabname": "gaiamag"
+        },
+        {
+          "band": "J",
+          "value": "9.041",
+          "value_e": "0.022",
+          "mnotes": "TIC v8.2",
+          "mdate": "2019-04-15",
+          "muser": "TESS project",
+          "mgroup": "",
+          "mtag": "",
+          "mtabname": "jmag"
+        },
+        {
+          "band": "H",
+          "value": "8.731",
+          "value_e": "0.033",
+          "mnotes": "TIC v8.2",
+          "mdate": "2019-04-15",
+          "muser": "TESS project",
+          "mgroup": "",
+          "mtag": "",
+          "mtabname": "hmag"
+        }
+      ]
+    },
+    "n_sg1_time_series": 2,
+    "n_sg2_sg4_spectroscopy": 2,
+    "n_sg3_imaging": 6,
+    "n_public_files": 17,
+    "sg1_time_series": {
+      "n": 2,
+      "head": [
+        {
+          "telescope": "CHEOPS (0.30 m)",
+          "camera": "CHEOPS",
+          "filter": "CHEOPS: 0.715 (0.77) microns",
+          "date": "2023-10-20",
+          "duration_min": "297.0",
+          "n_obs": "198",
+          "observer": "osborn",
+          "notes": "Short filler transit observation of TOI4647 performed by the CHEOPS GTO (CHATEAUX project)"
+        },
+        {
+          "telescope": "CHEOPS (0.30 m)",
+          "camera": "CHEOPS",
+          "filter": "CHEOPS: 0.715 (0.77) microns",
+          "date": "2023-11-22",
+          "duration_min": "248.0",
+          "n_obs": "163",
+          "observer": "osborn",
+          "notes": "Short filler transit observation of TOI4647 performed by the CHEOPS GTO (CHATEAUX project)"
+        }
+      ]
+    },
+    "sg2_sg4_spectroscopy": {
+      "n": 2,
+      "head": [
+        {
+          "telescope": "FLWO (1.5 m)",
+          "instrument": "TRES",
+          "resolution": "44000",
+          "wavelength": "3850 to 9096 Angstroms",
+          "snr": "35.1",
+          "date": "2022-01-07 01:52:38",
+          "observer": "bieryla",
+          "notes": ""
+        },
+        {
+          "telescope": "FLWO (1.5 m)",
+          "instrument": "TRES",
+          "resolution": "44000",
+          "wavelength": "3850 to 9096 Angstroms",
+          "snr": "32.3",
+          "date": "2021-12-07 02:28:43",
+          "observer": "bieryla",
+          "notes": ""
+        }
+      ]
+    },
+    "sg3_imaging": {
+      "n": 6,
+      "head": [
+        {
+          "telescope": "SAI-2.5m (2.5 m)",
+          "instrument": "Speckle Polarimeter",
+          "filter": "I",
+          "type": "Speckle",
+          "psf_arcsec": "0.083",
+          "contrast_text": "delta 7.7 mag @ 1\"",
+          "date": "2022-11-08",
+          "observer": "safonov",
+          "group": "tfopwg",
+          "notes": ""
+        },
+        {
+          "telescope": "WIYN (3.5 m)",
+          "instrument": "NESSI",
+          "filter": "562: 562 (44) nm",
+          "type": "Speckle",
+          "psf_arcsec": "0.040",
+          "contrast_text": "",
+          "date": "2022-09-15",
+          "observer": "everett",
+          "group": "",
+          "notes": ""
+        },
+        {
+          "telescope": "WIYN (3.5 m)",
+          "instrument": "NESSI",
+          "filter": "832: 832 (40) nm",
+          "type": "Speckle",
+          "psf_arcsec": "0.060",
+          "contrast_text": "",
+          "date": "2022-09-15",
+          "observer": "everett",
+          "group": "",
+          "notes": ""
+        },
+        {
+          "telescope": "SOAR (4.1 m)",
+          "instrument": "HRCam",
+          "filter": "I: 879 (289) nm",
+          "type": "Speckle",
+          "psf_arcsec": "0.06364",
+          "contrast_text": "delta 7.1 mag @ 1\"",
+          "date": "2022-06-10",
+          "observer": "ziegler",
+          "group": "",
+          "notes": ""
+        },
+        {
+          "telescope": "Shane (3 m)",
+          "instrument": "ShARCS",
+          "filter": "Ks: 2.15 (0.32) microns",
+          "type": "AO",
+          "psf_arcsec": null,
+          "contrast_text": "",
+          "date": "2021-12-18",
+          "observer": "dressing",
+          "group": "tfopwg",
+          "notes": "Shane NIR Adaptive Optics (PI: Dressing)"
+        },
+        {
+          "telescope": "Shane (3 m)",
+          "instrument": "ShARCS",
+          "filter": "J: 1.238 (0.271) microns",
+          "type": "AO",
+          "psf_arcsec": null,
+          "contrast_text": "",
+          "date": "2021-12-18",
+          "observer": "dressing",
+          "group": "tfopwg",
+          "notes": "Shane NIR Adaptive Optics (PI: Dressing)"
+        }
+      ]
+    },
+    "downloaded_contrast_curves": {
+      "n": 2,
+      "head": [
+        {
+          "fid": "888792",
+          "fname": "TIC303204165P-sh20220915b.dat",
+          "fdesc": "WIYN speckle background limit table at 562nm",
+          "filename": "TIC303204165P-sh20220915b.dat",
+          "sha256": "cc71d1b121e18f2c786ad058e3dd64e3136b1541928d34c232d24cb0da7a5ce9",
+          "bytes_n": 2855,
+          "n_points": 123,
+          "delta_mag_at_0p5as": 4.946,
+          "delta_mag_at_1p0as": 5.339,
+          "max_delta_mag": 5.448,
+          "points": {
+            "_truncated_list_len": 123,
+            "head": [
+              {
+                "sep_arcsec": 0.0,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.01,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.02,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.03,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.04,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.040407,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.05,
+                "delta_mag": 0.380804
+              },
+              {
+                "sep_arcsec": 0.06,
+                "delta_mag": 0.777752
+              }
+            ]
+          }
+        },
+        {
+          "fid": "888793",
+          "fname": "TIC303204165P-sh20220915r.dat",
+          "fdesc": "WIYN speckle background limit table at 832nm",
+          "filename": "TIC303204165P-sh20220915r.dat",
+          "sha256": "76d744ac0f4d87d6e32e534daed255e854ac7d76c4dcb2896fb93ff7ffa635a0",
+          "bytes_n": 2855,
+          "n_points": 123,
+          "delta_mag_at_0p5as": 5.502,
+          "delta_mag_at_1p0as": 6.311,
+          "max_delta_mag": 6.393,
+          "points": {
+            "_truncated_list_len": 123,
+            "head": [
+              {
+                "sep_arcsec": 0.0,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.01,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.02,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.03,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.04,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.05,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.059819,
+                "delta_mag": 0.0
+              },
+              {
+                "sep_arcsec": 0.06,
+                "delta_mag": 0.007659
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "notable_files_and_papers": {
+      "n": 1,
+      "head": [
+        {
+          "fname": "TIC303204165.01O-ml20260310-raven.pdf",
+          "fdate": "2026-06-08 04:51:56",
+          "fuser": "lafargamagro",
+          "fdesc": "Summary file for TIC 303204165.01, RAVEN, Lafarga et al. 2026 https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag512L/abstract"
+        }
+      ]
+    },
+    "files": {
+      "n": 17,
+      "head": [
+        {
+          "fid": "993013",
+          "fname": "TIC303204165I-cd20211218_ShARCS_AO_Ks_3arcsec.pdf",
+          "ftype": "Image",
+          "fext": "pdf",
+          "fdate": "2024-08-02 10:18:51",
+          "fuser": "dressing",
+          "fdesc": "Annotated ShARCS AO image of TIC303204165 obtained in Ks on 2021-12-18. North is up. East is to left. See Dressing et al. (submitting 2024) for details.",
+          "download_url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=993013"
+        },
+        {
+          "fid": "993012",
+          "fname": "TIC303204165I-cd20211218_ShARCS_AO_Ks.fits",
+          "ftype": "Image",
+          "fext": "fits",
+          "fdate": "2024-08-02 10:18:50",
+          "fuser": "dressing",
+          "fdesc": "ShARCS AO image of TIC303204165 obtained in Ks on 2021-12-18. See Dressing et al. (submitting 2024) for details.",
+          "download_url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=993012"
+        },
+        {
+          "fid": "993011",
+          "fname": "TIC303204165I-cd20211218_ShARCS_AO_J_3arcsec.pdf",
+          "ftype": "Image",
+          "fext": "pdf",
+          "fdate": "2024-08-02 10:18:50",
+          "fuser": "dressing",
+          "fdesc": "Annotated ShARCS AO image of TIC303204165 obtained in J on 2021-12-18. North is up. East is to left. See Dressing et al. (submitting 2024) for details.",
+          "download_url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=993011"
+        },
+        {
+          "fid": "993010",
+          "fname": "TIC303204165I-cd20211218_ShARCS_AO_J.fits",
+          "ftype": "Image",
+          "fext": "fits",
+          "fdate": "2024-08-02 10:18:50",
+          "fuser": "dressing",
+          "fdesc": "ShARCS AO image of TIC303204165 obtained in J on 2021-12-18. See Dressing et al. (submitting 2024) for details.",
+          "download_url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=993010"
+        },
+        {
+          "fid": "898990",
+          "fname": "TIC303204165I-bs20221108172729.png",
+          "ftype": "Image",
+          "fext": "png",
+          "fdate": "2023-01-04 03:35:09",
+          "fuser": "safonov",
+          "fdesc": "SAI-2.5m speckle sensitivity curve and ACF",
+          "download_url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=898990"
+        },
+        {
+          "fid": "889157",
+          "fname": "TIC303204165I-sh20220915r.fits",
+          "ftype": "Image",
+          "fext": "fits",
+          "fdate": "2022-10-24 10:04:57",
+          "fuser": "everett",
+          "fdesc": "WIYN speckle image at 832nm",
+          "download_url": "https://exofop.ipac.caltech.edu/tess/get_file.php?id=889157"
+        }
+      ]
+    }
+  },
+  "data": {
+    "lc_files": [
+      {
+        "sector": 42,
+        "filename": "tess2021232031932-s0042-0000000303204165-0213-s_lc.fits",
+        "sha256": "9eab3ee3fb2c543ea4cd846806cb8086fcbcb7ef88ffd9abcbe42eaad996717a"
+      },
+      {
+        "sector": 43,
+        "filename": "tess2021258175143-s0043-0000000303204165-0214-s_lc.fits",
+        "sha256": "2f6d74fceb82e841353594e715ad6acfb6d6bc340e1513e0aaf612f56f8eedc9"
+      },
+      {
+        "sector": 57,
+        "filename": "tess2022273165103-s0057-0000000303204165-0245-s_lc.fits",
+        "sha256": "e00b864eaadd9b52590f0c2c6fc7aeb51f17de9debf5414c418532ef08686e7f"
+      },
+      {
+        "sector": 70,
+        "filename": "tess2023263165758-s0070-0000000303204165-0265-s_lc.fits",
+        "sha256": "017e24bfbec8d55f89fc21a9e4f4ea224a8cec3367f090a135aeb42079768518"
+      },
+      {
+        "sector": 84,
+        "filename": "tess2024274222008-s0084-0000000303204165-0281-s_lc.fits",
+        "sha256": "18e5fa8f64e4f03cca93a6841e92a0309a0381e451a63a27c8bcb838305a47b0"
+      }
+    ],
+    "tpf_files": [
+      {
+        "sector": 42,
+        "filename": "tess2021232031932-s0042-0000000303204165-0213-s_tp.fits",
+        "sha256": "3af692d4af14bbef2668bf933229383ebee8c9f091e38a39051a6aa0ea422712",
+        "slice_only": false
+      },
+      {
+        "sector": 57,
+        "filename": "tess2022273165103-s0057-0000000303204165-0245-s_tp.fits",
+        "sha256": "986849e2c0b990c990b90c98cabc6ac58db4c97bd260a521a737393e947fc02d",
+        "slice_only": false
+      },
+      {
+        "sector": 70,
+        "filename": "tess2023263165758-s0070-0000000303204165-0265-s_tp.fits",
+        "sha256": "6924220aa9ce738133ddf4b8593f54da3deefa3b44203c1e049412e5fca5decc",
+        "slice_only": false
+      },
+      {
+        "sector": 84,
+        "filename": "tess2024274222008-s0084-0000000303204165-0281-s_tp.fits",
+        "sha256": "ce70738617e8fff57d0337f12c971a862d25c7f1d1f7785752d2eb1c4903af82",
+        "slice_only": false
+      }
+    ]
+  },
+  "star": {
+    "teff": 5991.0,
+    "rad": 0.968041,
+    "mass": 1.1031831333214774,
+    "tmag": 9.59055,
+    "ra": 5.246066,
+    "dec": 12.324003,
+    "logg": 4.50886011
+  },
+  "lightcurve": {
+    "ok": true,
+    "n_sectors": 5,
+    "sectors": [
+      42,
+      43,
+      57,
+      70,
+      84
+    ],
+    "sigma_pt_ppm": 825.5279815202211,
+    "beta_red_noise": 1.3566280538355235,
+    "ephemeris_input": {
+      "period_d": 3.293051,
+      "t0_bjd": 2459449.84971
+    },
+    "ephemeris_refinement": {
+      "snr_best": 10.640545224966973,
+      "period_d": 3.2930655748880238,
+      "t0_bjd": 2459449.8548558336,
+      "dp_d": 1.4574888023588528e-05,
+      "dt0_min": 7.410000041127205,
+      "grid_dp_max_d": 0.0002914977604691977
+    },
+    "ephemeris_used": {
+      "period_d": 3.293051,
+      "t0_bjd": 2459449.84971,
+      "refined": false
+    },
+    "box": {
+      "depth_ppm": 205.54143725674143,
+      "err_ppm": 27.1384642813251,
+      "snr": 7.573805029129135,
+      "n_in": 1703
+    },
+    "trapezoid": {
+      "depth_ppm": 211.33021179675782,
+      "t14_h": 2.717,
+      "t12_over_t14": 0.2,
+      "center_offset_min": 7.409999999999998,
+      "delta_chi2_vs_flat": 112.953096460622,
+      "n_pts": 8445
+    },
+    "per_sector": [
+      {
+        "sector": 42,
+        "n_transits": 5,
+        "sigma_pt_ppm": 838.7703310155096,
+        "n_masked_other_planets": 611,
+        "depth_ppm": 156.91204651146924,
+        "err_ppm": 65.91674018064163,
+        "snr": 2.3804582277803696,
+        "n_in": 298
+      },
+      {
+        "sector": 43,
+        "n_transits": 5,
+        "sigma_pt_ppm": 825.5279815202211,
+        "n_masked_other_planets": 456,
+        "depth_ppm": 201.02141992793972,
+        "err_ppm": 65.20510281486204,
+        "snr": 3.0829093314782927,
+        "n_in": 295
+      },
+      {
+        "sector": 57,
+        "n_transits": 8,
+        "sigma_pt_ppm": 812.7452557200284,
+        "n_masked_other_planets": 759,
+        "depth_ppm": 194.30724087632098,
+        "err_ppm": 54.189490301750595,
+        "snr": 3.585699732445055,
+        "n_in": 414
+      },
+      {
+        "sector": 70,
+        "n_transits": 6,
+        "sigma_pt_ppm": 855.6303422785874,
+        "n_masked_other_planets": 610,
+        "depth_ppm": 148.25580609380182,
+        "err_ppm": 61.52079963906898,
+        "snr": 2.4098484896748884,
+        "n_in": 356
+      },
+      {
+        "sector": 84,
+        "n_transits": 6,
+        "sigma_pt_ppm": 812.0293676738378,
+        "n_masked_other_planets": 610,
+        "depth_ppm": 329.28816369481274,
+        "err_ppm": 59.743831478204946,
+        "snr": 5.511667992283686,
+        "n_in": 340
+      }
+    ],
+    "stationarity": {
+      "weighted_mean_depth_ppm": 208.0987195210464,
+      "chi2": 5.7405071638160345,
+      "dof": 4,
+      "p_value": 0.21938358492374593,
+      "loto": [
+        {
+          "left_out_sector": 42,
+          "snr": 7.223972925457,
+          "depth_ppm": 215.839307796972
+        },
+        {
+          "left_out_sector": 43,
+          "snr": 6.912385313825646,
+          "depth_ppm": 206.30948903169593
+        },
+        {
+          "left_out_sector": 57,
+          "snr": 6.700181871999917,
+          "depth_ppm": 209.00309860270966
+        },
+        {
+          "left_out_sector": 70,
+          "snr": 7.241346303667184,
+          "depth_ppm": 220.96735209370254
+        },
+        {
+          "left_out_sector": 84,
+          "snr": 5.795792300426073,
+          "depth_ppm": 175.81562857690759
+        }
+      ],
+      "min_loto_snr": 5.795792300426073
+    },
+    "odd_even": {
+      "odd": {
+        "depth_ppm": 231.62160583864483,
+        "err_ppm": 37.56139485310767,
+        "snr": 6.166480418111561,
+        "n_in": 889
+      },
+      "even": {
+        "depth_ppm": 177.16419529595018,
+        "err_ppm": 39.25368107065223,
+        "snr": 4.513314177518141,
+        "n_in": 814
+      },
+      "z_odd_even": 1.0023517516346478
+    },
+    "secondary": {
+      "depth_ppm": -62.66810388558369,
+      "err_ppm": 26.748635577995188,
+      "snr": -2.342852356070742,
+      "n_in": 1753,
+      "z_secondary": -2.3428523560707415
+    },
+    "sap": {
+      "ok": true,
+      "depth_ppm": 188.54885049034255,
+      "err_ppm": 28.666593760758413,
+      "snr": 6.577302209809325,
+      "n_in": 1703,
+      "beta": 1.3909533141197292,
+      "sap_over_pdc_depth": 0.9173276834433464,
+      "mean_crowdsap": 0.997205366,
+      "sap_over_pdc_expected_from_crowdsap": 0.997205366
+    },
+    "scrambled_null": {
+      "true_snr_cumsum": 7.334029896382595,
+      "n_trials": 4000,
+      "null_snr_mean": -0.3409747843412345,
+      "null_snr_std": 0.9538621703715958,
+      "null_snr_max": 2.1202030041196345,
+      "null_snr_p99": 1.7169659990926778,
+      "p_empirical": 0.00024993751562109475,
+      "z_vs_null": 8.046240766350845
+    },
+    "n_individual_transits": 29,
+    "transits": [
+      {
+        "epoch": 0,
+        "depth_ppm": 260.2079832867897,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 1,
+        "depth_ppm": 90.3673573159446,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 4,
+        "depth_ppm": 360.86585556343795,
+        "err_ppm": 144.58291178210604
+      },
+      {
+        "epoch": 5,
+        "depth_ppm": 203.67444094683592,
+        "err_ppm": 144.58291178210604
+      },
+      {
+        "epoch": 6,
+        "depth_ppm": -127.83886198787945,
+        "err_ppm": 144.58291178210604
+      },
+      {
+        "epoch": 8,
+        "depth_ppm": 325.4812508825889,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 9,
+        "depth_ppm": 122.61258380386015,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 12,
+        "depth_ppm": 49.52072617624353,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 13,
+        "depth_ppm": 377.25850616293604,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 14,
+        "depth_ppm": 117.66755993545294,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 123,
+        "depth_ppm": 373.4341452022616,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 124,
+        "depth_ppm": 146.96742841351886,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 125,
+        "depth_ppm": 196.0303089420859,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 127,
+        "depth_ppm": 211.3554797503933,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 128,
+        "depth_ppm": 114.58821540449524,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 130,
+        "depth_ppm": 182.32743076647708,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 131,
+        "depth_ppm": 197.70053908954125,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 231,
+        "depth_ppm": 34.32976784037443,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 232,
+        "depth_ppm": 215.8799562190818,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 233,
+        "depth_ppm": 73.5710361213057,
+        "err_ppm": 144.58291178210604
+      },
+      {
+        "epoch": 235,
+        "depth_ppm": 228.3566452033387,
+        "err_ppm": 144.58291178210604
+      },
+      {
+        "epoch": 236,
+        "depth_ppm": -32.28133212945324,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 237,
+        "depth_ppm": 369.70880189146686,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 345,
+        "depth_ppm": 605.4074545015959,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 346,
+        "depth_ppm": 164.62811472031393,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 347,
+        "depth_ppm": 137.543247300352,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 350,
+        "depth_ppm": 363.1074302317354,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 351,
+        "depth_ppm": 282.63236975234213,
+        "err_ppm": 145.80304237389444
+      },
+      {
+        "epoch": 352,
+        "depth_ppm": 465.2982505277315,
+        "err_ppm": 166.94996607523765
+      }
+    ],
+    "rp_re_from_box_depth": 1.5138144602596044
+  },
+  "centroid_mom": {
+    "ok": true,
+    "per_sector": [
+      {
+        "sector": 42,
+        "dcol_px": 8.071771637120135e-05,
+        "dcol_err_px": 0.00012642576970553485,
+        "drow_px": 0.00015058320280553195,
+        "drow_err_px": 0.0001934686257390023
+      },
+      {
+        "sector": 43,
+        "dcol_px": -1.0159602607746947e-05,
+        "dcol_err_px": 0.00014138051698280369,
+        "drow_px": 0.0004925583733329881,
+        "drow_err_px": 0.00017693590966118863
+      },
+      {
+        "sector": 57,
+        "dcol_px": -9.769244449498425e-06,
+        "dcol_err_px": 0.00011941578833822365,
+        "drow_px": -1.428461161266427e-05,
+        "drow_err_px": 0.0001033418779716644
+      },
+      {
+        "sector": 70,
+        "dcol_px": 7.610214681809502e-05,
+        "dcol_err_px": 0.00013289167858127076,
+        "drow_px": -0.0001002502707913405,
+        "drow_err_px": 0.00010903491354640527
+      },
+      {
+        "sector": 84,
+        "dcol_px": 0.0002982246173100511,
+        "dcol_err_px": 0.00011619906231748348,
+        "drow_px": 6.639289710504707e-05,
+        "drow_err_px": 9.523010300572345e-05
+      }
+    ],
+    "z_shift_per_sector": [
+      1.0066946512789314,
+      2.784750991051568,
+      0.16062157016451056,
+      1.0831895011414439,
+      2.6595066232709477
+    ],
+    "chi2_total": 17.040346466483502,
+    "dof": 10,
+    "implied_offset_arcsec_per_sector": [
+      17.45588185241253,
+      50.33498870099296,
+      1.7681121617464568,
+      12.859383883368965,
+      31.215307713406403
+    ],
+    "implied_offset_err_arcsec_per_sector": [
+      23.61270640023863,
+      23.139631323693543,
+      16.13486343880474,
+      17.56264439609059,
+      15.349536084960212
+    ]
+  },
+  "contracts": {
+    "local_epoch_grid_ok": true,
+    "flux_deficit_ok": true,
+    "fp32_absolute_bjd_rejected": true
+  },
+  "gaia": {
+    "n_sources": 15,
+    "target_row": {
+      "source_id": 2755335049255477504,
+      "designation": "Gaia DR4 2755335049255477504",
+      "ra": 5.24607896470355,
+      "dec": 12.324020374812664,
+      "ref_epoch": 2017.5,
+      "parallax": 8.55576413665804,
+      "parallax_error": 0.011835439,
+      "parallax_over_error": 722.8937,
+      "pmra": 22.30555145462932,
+      "pmra_error": 0.0061101755,
+      "pmdec": 31.15484501378874,
+      "pmdec_error": 0.0061330074,
+      "phot_g_mean_mag": 10.024894,
+      "phot_bp_mean_mag": 10.331921,
+      "phot_rp_mean_mag": 9.545385,
+      "bp_rp": 0.78653526,
+      "phot_g_n_obs": 330,
+      "ruwe": 1.0412581,
+      "astrometric_excess_noise": 0.030223798,
+      "astrometric_gof_al": 1.0987718,
+      "ipd_frac_multi_peak": 0,
+      "ipd_frac_odd_win": 0,
+      "ipd_frac_high_gof": 7,
+      "blended": 0,
+      "radial_velocity": -4.150427,
+      "radial_velocity_error": 0.17269178,
+      "rv_nb_transits": 21.0,
+      "rv_renormalised_gof": -1.4277699,
+      "rv_assumed_sb2": 0.0,
+      "fraction_double_lined": 0.0,
+      "has_systemic_rv": 0.0,
+      "grvs_mag": 9.360649,
+      "vbroad": 8.016937,
+      "phot_variable_flag": "NON_VARIABLE",
+      "phot_variable_best_class": null,
+      "phot_variable_score": 0.008771141,
+      "teff": 5952.808,
+      "logg": 4.28469,
+      "mh": 0.05880095,
+      "ag": 0.0418,
+      "ebpminrp": 0.0209,
+      "distance_gspphot": 116.0173,
+      "catalog_release": "DR4",
+      "sep_arcsec": 0.07740505199425173,
+      "phot_g_const_prob": 0.0,
+      "phot_g_stetson_index": 0.40796268,
+      "phot_g_abbe_value": 0.7046333,
+      "phot_g_flux_median": 1736178.4,
+      "phot_g_flux_min": 1720135.6,
+      "phot_g_flux_mad": 2296.1353,
+      "phot_g_pc05": 1729871.2,
+      "phot_g_pc95": 1741210.8,
+      "phot_g_n_outlier": 1,
+      "phot_g_n_cal": 436
+    },
+    "neighbors_within_60as": [
+      {
+        "source_id": 2755335049255477376,
+        "designation": "Gaia DR4 2755335049255477376",
+        "ra": 5.245524282089954,
+        "dec": 12.323585194687016,
+        "ref_epoch": 2017.5,
+        "parallax": null,
+        "parallax_error": null,
+        "parallax_over_error": null,
+        "pmra": null,
+        "pmra_error": null,
+        "pmdec": null,
+        "pmdec_error": null,
+        "phot_g_mean_mag": 20.864624,
+        "phot_bp_mean_mag": null,
+        "phot_rp_mean_mag": null,
+        "bp_rp": null,
+        "phot_g_n_obs": 35,
+        "ruwe": null,
+        "astrometric_excess_noise": null,
+        "astrometric_gof_al": 47.76665,
+        "ipd_frac_multi_peak": 0,
+        "ipd_frac_odd_win": 0,
+        "ipd_frac_high_gof": 0,
+        "blended": 0,
+        "radial_velocity": null,
+        "radial_velocity_error": null,
+        "rv_nb_transits": null,
+        "rv_renormalised_gof": null,
+        "rv_assumed_sb2": null,
+        "fraction_double_lined": null,
+        "has_systemic_rv": null,
+        "grvs_mag": null,
+        "vbroad": null,
+        "phot_variable_flag": "VARIABLE",
+        "phot_variable_best_class": null,
+        "phot_variable_score": 0.8709054,
+        "teff": null,
+        "logg": null,
+        "mh": null,
+        "ag": null,
+        "ebpminrp": null,
+        "distance_gspphot": null,
+        "catalog_release": "DR4",
+        "sep_arcsec": 2.4274015109733864,
+        "phot_g_const_prob": 1.315105e-25,
+        "phot_g_stetson_index": 0.7469264,
+        "phot_g_abbe_value": 0.6573391,
+        "phot_g_flux_median": 93.58745,
+        "phot_g_flux_min": 19.034805,
+        "phot_g_flux_mad": 30.75871,
+        "phot_g_pc05": 22.305977,
+        "phot_g_pc95": 179.10188,
+        "phot_g_n_outlier": 0,
+        "phot_g_n_cal": 35
+      },
+      {
+        "source_id": 2755335044959992832,
+        "designation": "Gaia DR4 2755335044959992832",
+        "ra": 5.251558342956045,
+        "dec": 12.319563893274982,
+        "ref_epoch": 2017.5,
+        "parallax": 0.6231839198234791,
+        "parallax_error": 0.3552723,
+        "parallax_over_error": 1.7541022,
+        "pmra": 4.046288668566003,
+        "pmra_error": 0.19064051,
+        "pmdec": -7.952438977816837,
+        "pmdec_error": 0.17922018,
+        "phot_g_mean_mag": 19.84012,
+        "phot_bp_mean_mag": 20.416855,
+        "phot_rp_mean_mag": 19.171286,
+        "bp_rp": 1.2455692,
+        "phot_g_n_obs": 392,
+        "ruwe": 1.0035481,
+        "astrometric_excess_noise": 0.0,
+        "astrometric_gof_al": 0.116357744,
+        "ipd_frac_multi_peak": 0,
+        "ipd_frac_odd_win": 0,
+        "ipd_frac_high_gof": 0,
+        "blended": 0,
+        "radial_velocity": null,
+        "radial_velocity_error": null,
+        "rv_nb_transits": null,
+        "rv_renormalised_gof": null,
+        "rv_assumed_sb2": null,
+        "fraction_double_lined": null,
+        "has_systemic_rv": null,
+        "grvs_mag": null,
+        "vbroad": null,
+        "phot_variable_flag": "NON_VARIABLE",
+        "phot_variable_best_class": null,
+        "phot_variable_score": 0.00023427539,
+        "teff": 4729.328,
+        "logg": 4.7568,
+        "mh": -1.1141,
+        "ag": -0.007,
+        "ebpminrp": -0.0036,
+        "distance_gspphot": 3581.9604,
+        "catalog_release": "DR4",
+        "sep_arcsec": 25.070514069113184,
+        "phot_g_const_prob": 0.07532446,
+        "phot_g_stetson_index": 0.037728008,
+        "phot_g_abbe_value": 0.949451,
+        "phot_g_flux_median": 204.57161,
+        "phot_g_flux_min": 137.94681,
+        "phot_g_flux_mad": 9.731295,
+        "phot_g_pc05": 179.70726,
+        "phot_g_pc95": 239.77458,
+        "phot_g_n_outlier": 1,
+        "phot_g_n_cal": 398
+      },
+      {
+        "source_id": 2755334946176491520,
+        "designation": "Gaia DR4 2755334946176491520",
+        "ra": 5.24087451512713,
+        "dec": 12.318886935788203,
+        "ref_epoch": 2017.5,
+        "parallax": null,
+        "parallax_error": null,
+        "parallax_over_error": null,
+        "pmra": null,
+        "pmra_error": null,
+        "pmdec": null,
+        "pmdec_error": null,
+        "phot_g_mean_mag": 21.053875,
+        "phot_bp_mean_mag": 20.844118,
+        "phot_rp_mean_mag": 20.437096,
+        "bp_rp": 0.40702248,
+        "phot_g_n_obs": 44,
+        "ruwe": null,
+        "astrometric_excess_noise": null,
+        "astrometric_gof_al": -0.71649665,
+        "ipd_frac_multi_peak": 0,
+        "ipd_frac_odd_win": 0,
+        "ipd_frac_high_gof": 0,
+        "blended": 0,
+        "radial_velocity": null,
+        "radial_velocity_error": null,
+        "rv_nb_transits": null,
+        "rv_renormalised_gof": null,
+        "rv_assumed_sb2": null,
+        "fraction_double_lined": null,
+        "has_systemic_rv": null,
+        "grvs_mag": null,
+        "vbroad": null,
+        "phot_variable_flag": "NON_VARIABLE",
+        "phot_variable_best_class": null,
+        "phot_variable_score": 0.00016454875,
+        "teff": null,
+        "logg": null,
+        "mh": null,
+        "ag": null,
+        "ebpminrp": null,
+        "distance_gspphot": null,
+        "catalog_release": "DR4",
+        "sep_arcsec": 25.934574228412423,
+        "phot_g_const_prob": 0.87072784,
+        "phot_g_stetson_index": -0.08774629,
+        "phot_g_abbe_value": 0.9948462,
+        "phot_g_flux_median": 67.79757,
+        "phot_g_flux_min": 37.52717,
+        "phot_g_flux_mad": 5.356217,
+        "phot_g_pc05": 49.972042,
+        "phot_g_pc95": 97.1693,
+        "phot_g_n_outlier": 0,
+        "phot_g_n_cal": 44
+      },
+      {
+        "source_id": 2755335117974761728,
+        "designation": "Gaia DR4 2755335117974761728",
+        "ra": 5.235166572284305,
+        "dec": 12.3300901287686,
+        "ref_epoch": 2017.5,
+        "parallax": 0.4054831392360838,
+        "parallax_error": 0.044687267,
+        "parallax_over_error": 9.073796,
+        "pmra": 2.3482724859173527,
+        "pmra_error": 0.022962524,
+        "pmdec": -3.3345866818330903,
+        "pmdec_error": 0.023592502,
+        "phot_g_mean_mag": 16.363764,
+        "phot_bp_mean_mag": 16.708464,
+        "phot_rp_mean_mag": 15.848476,
+        "bp_rp": 0.85998726,
+        "phot_g_n_obs": 379,
+        "ruwe": 1.0277913,
+        "astrometric_excess_noise": 0.11577142,
+        "astrometric_gof_al": 0.74899983,
+        "ipd_frac_multi_peak": 0,
+        "ipd_frac_odd_win": 0,
+        "ipd_frac_high_gof": 1,
+        "blended": 0,
+        "radial_velocity": null,
+        "radial_velocity_error": null,
+        "rv_nb_transits": null,
+        "rv_renormalised_gof": null,
+        "rv_assumed_sb2": 0.0,
+        "fraction_double_lined": null,
+        "has_systemic_rv": 0.0,
+        "grvs_mag": 15.387347,
+        "vbroad": null,
+        "phot_variable_flag": "NON_VARIABLE",
+        "phot_variable_best_class": null,
+        "phot_variable_score": 0.00024397795,
+        "teff": 6034.245,
+        "logg": 4.3948,
+        "mh": -0.1205,
+        "ag": 0.2997,
+        "ebpminrp": 0.151,
+        "distance_gspphot": 2164.9758,
+        "catalog_release": "DR4",
+        "sep_arcsec": 44.154851893387224,
+        "phot_g_const_prob": 0.005587616,
+        "phot_g_stetson_index": -0.01573477,
+        "phot_g_abbe_value": 0.9990903,
+        "phot_g_flux_median": 5059.784,
+        "phot_g_flux_min": 4908.079,
+        "phot_g_flux_mad": 31.050928,
+        "phot_g_pc05": 4978.962,
+        "phot_g_pc95": 5128.8154,
+        "phot_g_n_outlier": 2,
+        "phot_g_n_cal": 404
+      },
+      {
+        "source_id": 2755288109557382016,
+        "designation": "Gaia DR4 2755288109557382016",
+        "ra": 5.26225170403026,
+        "dec": 12.319045191112595,
+        "ref_epoch": 2017.5,
+        "parallax": 1.6360155853818057,
+        "parallax_error": 0.10183442,
+        "parallax_over_error": 16.065449,
+        "pmra": 19.138795470373392,
+        "pmra_error": 0.05391322,
+        "pmdec": -4.499933063118795,
+        "pmdec_error": 0.052725174,
+        "phot_g_mean_mag": 17.937057,
+        "phot_bp_mean_mag": 19.045038,
+        "phot_rp_mean_mag": 16.891262,
+        "bp_rp": 2.1537762,
+        "phot_g_n_obs": 386,
+        "ruwe": 0.96019083,
+        "astrometric_excess_noise": 0.0,
+        "astrometric_gof_al": -0.9988651,
+        "ipd_frac_multi_peak": 0,
+        "ipd_frac_odd_win": 0,
+        "ipd_frac_high_gof": 0,
+        "blended": 0,
+        "radial_velocity": null,
+        "radial_velocity_error": null,
+        "rv_nb_transits": null,
+        "rv_renormalised_gof": null,
+        "rv_assumed_sb2": 0.0,
+        "fraction_double_lined": null,
+        "has_systemic_rv": 0.0,
+        "grvs_mag": null,
+        "vbroad": null,
+        "phot_variable_flag": "NON_VARIABLE",
+        "phot_variable_best_class": null,
+        "phot_variable_score": 0.00012926669,
+        "teff": 3776.4797,
+        "logg": 4.7609,
+        "mh": -0.3001,
+        "ag": 0.4736,
+        "ebpminrp": 0.2511,
+        "distance_gspphot": 576.7176,
+        "catalog_release": "DR4",
+        "sep_arcsec": 59.65872977113557,
+        "phot_g_const_prob": 0.07966847,
+        "phot_g_stetson_index": 0.06357542,
+        "phot_g_abbe_value": 0.9253216,
+        "phot_g_flux_median": 1187.5431,
+        "phot_g_flux_min": 1103.2181,
+        "phot_g_flux_mad": 16.905567,
+        "phot_g_pc05": 1145.2871,
+        "phot_g_pc95": 1228.5056,
+        "phot_g_n_outlier": 0,
+        "phot_g_n_cal": 402
+      }
+    ],
+    "max_delta_G_any_blend": 9.217751527440246,
+    "max_delta_G_EB_blend": 8.465176538280293,
+    "feasibility": [
+      {
+        "source_id": 2755335049255477376,
+        "sep_arcsec": 2.4274015109733864,
+        "G": 20.864624,
+        "delta_G": 10.83973,
+        "required_depth_on_neighbor": 4.454627854079083,
+        "can_host_EB_le50pct": false,
+        "can_host_any_le100pct": false
+      },
+      {
+        "source_id": 2755335044959992832,
+        "sep_arcsec": 25.070514069113184,
+        "G": 19.84012,
+        "delta_G": 9.815226,
+        "required_depth_on_neighbor": 1.733968775092844,
+        "can_host_EB_le50pct": false,
+        "can_host_any_le100pct": false
+      },
+      {
+        "source_id": 2755334946176491520,
+        "sep_arcsec": 25.934574228412423,
+        "G": 21.053875,
+        "delta_G": 11.028981000000002,
+        "required_depth_on_neighbor": 5.302841212653268,
+        "can_host_EB_le50pct": false,
+        "can_host_any_le100pct": false
+      },
+      {
+        "source_id": 2755335117974761728,
+        "sep_arcsec": 44.154851893387224,
+        "G": 16.363764,
+        "delta_G": 6.33887,
+        "required_depth_on_neighbor": 0.07074747978615344,
+        "can_host_EB_le50pct": true,
+        "can_host_any_le100pct": true
+      },
+      {
+        "source_id": 2755288109557382016,
+        "sep_arcsec": 59.65872977113557,
+        "G": 17.937057,
+        "delta_G": 7.912163,
+        "required_depth_on_neighbor": 0.3006502703451348,
+        "can_host_EB_le50pct": true,
+        "can_host_any_le100pct": true
+      },
+      {
+        "source_id": 2755335152334499968,
+        "sep_arcsec": 65.70514067347892,
+        "G": 16.022745,
+        "delta_G": 5.997851000000001,
+        "required_depth_on_neighbor": 0.05173312651354702,
+        "can_host_EB_le50pct": true,
+        "can_host_any_le100pct": true
+      },
+      {
+        "source_id": 2755335148039213056,
+        "sep_arcsec": 72.5641243611283,
+        "G": 18.033785,
+        "delta_G": 8.008891000000002,
+        "required_depth_on_neighbor": 0.3286453490189059,
+        "can_host_EB_le50pct": true,
+        "can_host_any_le100pct": true
+      },
+      {
+        "source_id": 2755335324133382656,
+        "sep_arcsec": 75.51169805411799,
+        "G": 19.721874,
+        "delta_G": 9.69698,
+        "required_depth_on_neighbor": 1.5550658918996911,
+        "can_host_EB_le50pct": false,
+        "can_host_any_le100pct": false
+      },
+      {
+        "source_id": 2755335014895134464,
+        "sep_arcsec": 76.96612147918142,
+        "G": 20.369757,
+        "delta_G": 10.344863,
+        "required_depth_on_neighbor": 2.824074822385156,
+        "can_host_EB_le50pct": false,
+        "can_host_any_le100pct": false
+      },
+      {
+        "source_id": 2755335354197643392,
+        "sep_arcsec": 90.12834953877096,
+        "G": 18.126083,
+        "delta_G": 8.101189000000002,
+        "required_depth_on_neighbor": 0.3577869979445899,
+        "can_host_EB_le50pct": true,
+        "can_host_any_le100pct": true
+      },
+      {
+        "source_id": 2755288006479656960,
+        "sep_arcsec": 92.58767206643563,
+        "G": 20.358858,
+        "delta_G": 10.333964000000002,
+        "required_depth_on_neighbor": 2.795869637875078,
+        "can_host_EB_le50pct": false,
+        "can_host_any_le100pct": false
+      },
+      {
+        "source_id": 2755288040837901440,
+        "sep_arcsec": 123.53557794426557,
+        "G": 18.857548,
+        "delta_G": 8.832654000000002,
+        "required_depth_on_neighbor": 0.7015978336988806,
+        "can_host_EB_le50pct": false,
+        "can_host_any_le100pct": true
+      },
+      {
+        "source_id": 2755335289773453056,
+        "sep_arcsec": 140.5531078446243,
+        "G": 19.24349,
+        "delta_G": 9.218596000000002,
+        "required_depth_on_neighbor": 1.0009836319637708,
+        "can_host_EB_le50pct": false,
+        "can_host_any_le100pct": false
+      },
+      {
+        "source_id": 2755335427212406400,
+        "sep_arcsec": 145.6968983298139,
+        "G": 16.712692,
+        "delta_G": 6.687798000000001,
+        "required_depth_on_neighbor": 0.09748442753545661,
+        "can_host_EB_le50pct": true,
+        "can_host_any_le100pct": true
+      }
+    ],
+    "dr4_epoch_status": {
+      "2755335049255477504": {
+        "EPOCH_ASTROMETRY": "empty",
+        "EPOCH_PARAMETERS_RVS_SINGLE": "unavailable",
+        "EPOCH_PARAMETERS_RVS_DOUBLE": "unavailable",
+        "EPOCH_PHOTOMETRY": "unavailable"
+      },
+      "2755335049255477376": {
+        "EPOCH_ASTROMETRY": "empty",
+        "EPOCH_PARAMETERS_RVS_SINGLE": "unavailable",
+        "EPOCH_PARAMETERS_RVS_DOUBLE": "unavailable",
+        "EPOCH_PHOTOMETRY": "unavailable"
+      },
+      "2755335044959992832": {
+        "EPOCH_ASTROMETRY": "empty",
+        "EPOCH_PARAMETERS_RVS_SINGLE": "unavailable",
+        "EPOCH_PARAMETERS_RVS_DOUBLE": "unavailable",
+        "EPOCH_PHOTOMETRY": "unavailable"
+      },
+      "2755334946176491520": {
+        "EPOCH_ASTROMETRY": "empty",
+        "EPOCH_PARAMETERS_RVS_SINGLE": "unavailable",
+        "EPOCH_PARAMETERS_RVS_DOUBLE": "unavailable",
+        "EPOCH_PHOTOMETRY": "unavailable"
+      },
+      "2755335117974761728": {
+        "EPOCH_ASTROMETRY": "empty",
+        "EPOCH_PARAMETERS_RVS_SINGLE": "unavailable",
+        "EPOCH_PARAMETERS_RVS_DOUBLE": "unavailable",
+        "EPOCH_PHOTOMETRY": "unavailable"
+      },
+      "2755288109557382016": {
+        "EPOCH_ASTROMETRY": "empty",
+        "EPOCH_PARAMETERS_RVS_SINGLE": "unavailable",
+        "EPOCH_PARAMETERS_RVS_DOUBLE": "unavailable",
+        "EPOCH_PHOTOMETRY": "unavailable"
+      }
+    },
+    "neighbor_dr4_fold": [
+      {
+        "source_id": 2755335049255477504,
+        "sep_arcsec": 0.077,
+        "phot_g_mean_mag": 10.025,
+        "delta_g_mag": 0.0,
+        "required_undiluted_depth_frac": 0.000206,
+        "dilution_viable": true,
+        "epoch_status": "unavailable",
+        "n_epochs_g": 0,
+        "n_in_transit": 0,
+        "n_oot": 0,
+        "measured_depth_ppm": null,
+        "measured_depth_err_ppm": null,
+        "snr_dip": null,
+        "verdict": "UNAVAILABLE"
+      },
+      {
+        "source_id": 2755335049255477376,
+        "sep_arcsec": 2.427,
+        "phot_g_mean_mag": 20.865,
+        "delta_g_mag": 10.84,
+        "required_undiluted_depth_frac": 4.454422,
+        "dilution_viable": false,
+        "epoch_status": "unavailable",
+        "n_epochs_g": 0,
+        "n_in_transit": 0,
+        "n_oot": 0,
+        "measured_depth_ppm": null,
+        "measured_depth_err_ppm": null,
+        "snr_dip": null,
+        "verdict": "UNAVAILABLE"
+      },
+      {
+        "source_id": 2755335044959992832,
+        "sep_arcsec": 25.071,
+        "phot_g_mean_mag": 19.84,
+        "delta_g_mag": 9.815,
+        "required_undiluted_depth_frac": 1.733763,
+        "dilution_viable": false,
+        "epoch_status": "unavailable",
+        "n_epochs_g": 0,
+        "n_in_transit": 0,
+        "n_oot": 0,
+        "measured_depth_ppm": null,
+        "measured_depth_err_ppm": null,
+        "snr_dip": null,
+        "verdict": "UNAVAILABLE"
+      },
+      {
+        "source_id": 2755334946176491520,
+        "sep_arcsec": 25.935,
+        "phot_g_mean_mag": 21.054,
+        "delta_g_mag": 11.029,
+        "required_undiluted_depth_frac": 5.302636,
+        "dilution_viable": false,
+        "epoch_status": "unavailable",
+        "n_epochs_g": 0,
+        "n_in_transit": 0,
+        "n_oot": 0,
+        "measured_depth_ppm": null,
+        "measured_depth_err_ppm": null,
+        "snr_dip": null,
+        "verdict": "UNAVAILABLE"
+      },
+      {
+        "source_id": 2755335117974761728,
+        "sep_arcsec": 44.155,
+        "phot_g_mean_mag": 16.364,
+        "delta_g_mag": 6.339,
+        "required_undiluted_depth_frac": 0.070542,
+        "dilution_viable": true,
+        "epoch_status": "unavailable",
+        "n_epochs_g": 0,
+        "n_in_transit": 0,
+        "n_oot": 0,
+        "measured_depth_ppm": null,
+        "measured_depth_err_ppm": null,
+        "snr_dip": null,
+        "verdict": "UNAVAILABLE"
+      },
+      {
+        "source_id": 2755288109557382016,
+        "sep_arcsec": 59.659,
+        "phot_g_mean_mag": 17.937,
+        "delta_g_mag": 7.912,
+        "required_undiluted_depth_frac": 0.300445,
+        "dilution_viable": true,
+        "epoch_status": "unavailable",
+        "n_epochs_g": 0,
+        "n_in_transit": 0,
+        "n_oot": 0,
+        "measured_depth_ppm": null,
+        "measured_depth_err_ppm": null,
+        "snr_dip": null,
+        "verdict": "UNAVAILABLE"
+      }
+    ],
+    "al_photocenter_test": {
+      "status": "empty",
+      "n_epochs_al": 0,
+      "n_in_transit_al": 0,
+      "observed_in_transit_shift_mas": null,
+      "observed_shift_err_mas": null,
+      "z_score": null,
+      "predicted_scenarios": [
+        {
+          "label": "unresolved_100mas_blend",
+          "sep_mas": 100.0,
+          "predicted_max_shift_mas": 0.02056
+        },
+        {
+          "label": "gaia_2755335049255477376",
+          "sep_mas": 2427.4,
+          "predicted_max_shift_mas": 0.49903
+        }
+      ],
+      "verdict": "UNAVAILABLE"
+    }
+  },
+  "rv": {
+    "status": "empty",
+    "n_rows": 0
+  },
+  "pixel": [
+    {
+      "sector": 42,
+      "slice_only": false,
+      "hosts": [
+        {
+          "source_id": 2755335049255477504,
+          "G": 10.024894,
+          "sep_arcsec": 0.07740505199425173,
+          "col": 4.731481165329721,
+          "row": 3.894913665735819
+        },
+        {
+          "source_id": 2755335049255477376,
+          "G": 20.864624,
+          "sep_arcsec": 2.4274015109733864,
+          "col": 4.689564006053079,
+          "row": 4.023885235183006
+        },
+        {
+          "source_id": 2755335044959992832,
+          "G": 19.84012,
+          "sep_arcsec": 25.070514069113184,
+          "col": 3.625164562255459,
+          "row": 3.359764867525599
+        },
+        {
+          "source_id": 2755334946176491520,
+          "G": 21.053875,
+          "sep_arcsec": 25.934574228412423,
+          "col": 4.2123678038948,
+          "row": 5.103786114930244
+        },
+        {
+          "source_id": 2755335117974761728,
+          "G": 16.363764,
+          "sep_arcsec": 44.154851893387224,
+          "col": 6.445156260293054,
+          "row": 5.19235007822024
+        },
+        {
+          "source_id": 2755288109557382016,
+          "G": 17.937057,
+          "sep_arcsec": 59.65872977113557,
+          "col": 2.8405681519332084,
+          "row": 1.6972023463043806
+        },
+        {
+          "source_id": 2755335152334499968,
+          "G": 16.022745,
+          "sep_arcsec": 65.70514067347892,
+          "col": 7.036372611096201,
+          "row": 1.5362802963973219
+        },
+        {
+          "source_id": 2755335148039213056,
+          "G": 18.033785,
+          "sep_arcsec": 72.5641243611283,
+          "col": 7.962601992427437,
+          "row": 2.205830779502807
+        },
+        {
+          "source_id": 2755335324133382656,
+          "G": 19.721874,
+          "sep_arcsec": 75.51169805411799,
+          "col": 8.451087227610625,
+          "row": 4.169910101904109
+        },
+        {
+          "source_id": 2755335014895134464,
+          "G": 20.369757,
+          "sep_arcsec": 76.96612147918142,
+          "col": 5.025965950598947,
+          "row": 7.683741663275963
+        }
+      ],
+      "n_transits": 5,
+      "dipole_ratio_neg_over_pos": 0.4780121873418977,
+      "centroid_diff_colrow": [
+        4.228779652723795,
+        3.942084881944677
+      ],
+      "centroid_oot_colrow": [
+        4.40006901490801,
+        4.075185891706602
+      ],
+      "aperture_depth_ppm": 180.0324721030265,
+      "diff_centroid_offset_from_target_arcsec": 10.18623676397553,
+      "pos_corr": {
+        "ok": true,
+        "pos1": {
+          "jump_px": 0.00020118641845243146,
+          "err_px": 0.0005504771233564063,
+          "z": 0.36547643837721
+        },
+        "pos2": {
+          "jump_px": 9.081797121987013e-05,
+          "err_px": 0.002015968853112492,
+          "z": 0.04504929283984451
+        }
+      },
+      "pixel_model": {
+        "backend": "gpu",
+        "n_cadences": 1852,
+        "n_in_transit": 298,
+        "n_in_win": 60,
+        "t_exp_d": {
+          "_array_shape": [
+            1852
+          ],
+          "min": 0.0013889470137655735,
+          "max": 0.0013889470137655735
+        },
+        "in_tr": {
+          "_array_shape": [
+            1852
+          ],
+          "min": 0.0,
+          "max": 1.0
+        },
+        "v_h": [
+          1297238.5452649875,
+          0.00277995519232672,
+          0.03031203870713799,
+          0.0035309285729854052,
+          116.76934813535811,
+          7.223515665926067,
+          325.0579767878666,
+          12.625583864547826,
+          1.3762005401651032,
+          0.09131148395749687
+        ],
+        "P_hosts": {
+          "_array_shape": [
+            10,
+            121
+          ],
+          "min": 1.493258740165476e-10,
+          "max": 3828.476117501033
+        },
+        "host_flux": [
+          21685.319836236507,
+          1.00063072014128,
+          2.5708422695723208,
+          0.840569121259284,
+          63.18555898573332,
+          14.83544684812509,
+          86.50185720741472,
+          13.570924423965026,
+          2.8666444579325345,
+          1.5784129373778943
+        ],
+        "prf_sigma_pix": 0.82,
+        "host_depth": [
+          0.0001401088862912856,
+          3.0183980360296156,
+          0.5584310746779034,
+          1.0013125677760701,
+          0.0047515148008845124,
+          -0.047576399039434586,
+          0.006050597832920373,
+          0.0030209400248337533,
+          -0.03346826906870099,
+          0.03669431852648475
+        ],
+        "host_depth_phys": [
+          0.0001401088862912856,
+          1.0,
+          0.5584310746779034,
+          1.0,
+          0.0047515148008845124,
+          0.0,
+          0.006050597832920373,
+          0.0030209400248337533,
+          0.0,
+          0.03669431852648475
+        ],
+        "host_dlogL": [
+          3.794350751598346,
+          2.086308041588571,
+          1.4084471965037062,
+          0.5274894631280481,
+          0.39280707101398815,
+          0.0,
+          1.7731426302269302,
+          0.01716808860038331,
+          0.0,
+          0.018319318878006752
+        ],
+        "host_dlogL_free": [
+          3.7943507515983463,
+          3.7737843889531812,
+          1.4084471965037062,
+          0.5274903695255017,
+          0.3928070710139882,
+          2.436228523162131,
+          1.77314263022693,
+          0.01716808860038331,
+          0.22968598494293782,
+          0.018319318878006755
+        ],
+        "host_chi2": [
+          38179.04437138718,
+          38182.460456807195,
+          38183.81617849736,
+          38185.57809396411,
+          38185.84745874834,
+          38186.63307289037,
+          38183.086787629916,
+          38186.598736713175,
+          38186.63307289037,
+          38186.59643425261
+        ],
+        "chi2_null": 38186.63307289037,
+        "best_host": 0,
+        "best_host_margin": 1.7080427100097748,
+        "null_false_neb_rate": 0.0,
+        "null_dll_p95_by_host": [
+          1.538440211825526,
+          0.6093362083483937,
+          1.3446514671528182,
+          0.39459092262103634,
+          0.8361167633234144,
+          1.146762848512468,
+          1.1078922014677026,
+          0.9108023816222857,
+          1.0595323534975454,
+          0.9617968928131354
+        ],
+        "n_null_epochs": 200,
+        "cov": {
+          "model": "lw",
+          "lw_alpha": 0.05,
+          "red_noise_beta2": 1.0
+        },
+        "pos_corr1": {
+          "jump": 0.00024154858044775351,
+          "null_std": 0.008542911219596949,
+          "z": 0.028274738463119564
+        },
+        "pos_corr2": {
+          "jump": 0.00013537106079872935,
+          "null_std": 0.030964954079778638,
+          "z": 0.004371750736331048
+        },
+        "pos_corr_max_abs_z": 0.028274738463119564,
+        "dipole_ratio": 0.0,
+        "dipole_raw_ratio": 0.5610382491871402,
+        "dipole_sum_pos": 0.25003575401530603,
+        "dipole_sum_neg": 0.0,
+        "dipole_n_sig_pix": 1,
+        "pointing_dipole_flag": false,
+        "diff_image": {
+          "_array_shape": [
+            11,
+            11
+          ],
+          "min": -0.7353550627309117,
+          "max": 2.1837175108373943
+        },
+        "_parity_replay": {
+          "max_abs_dlogL": 1.2878587085651816e-14,
+          "max_abs_depth": 5.995204332975845e-15,
+          "backend_gpu": "gpu",
+          "best_host_cpu": 0
+        }
+      }
+    },
+    {
+      "sector": 57,
+      "slice_only": false,
+      "hosts": [
+        {
+          "source_id": 2755335049255477504,
+          "G": 10.024894,
+          "sep_arcsec": 0.07740505199425173,
+          "col": 4.7614686716328265,
+          "row": 5.1684455384803005
+        },
+        {
+          "source_id": 2755335049255477376,
+          "G": 20.864624,
+          "sep_arcsec": 2.4274015109733864,
+          "col": 4.620217445701334,
+          "row": 5.131549221328655
+        },
+        {
+          "source_id": 2755335044959992832,
+          "G": 19.84012,
+          "sep_arcsec": 25.070514069113184,
+          "col": 5.208392247755635,
+          "row": 3.9873000801335072
+        },
+        {
+          "source_id": 2755334946176491520,
+          "G": 21.053875,
+          "sep_arcsec": 25.934574228412423,
+          "col": 3.441857608752972,
+          "row": 4.700728119030348
+        },
+        {
+          "source_id": 2755335117974761728,
+          "G": 16.363764,
+          "sep_arcsec": 44.154851893387224,
+          "col": 3.573579950067062,
+          "row": 7.022107818212859
+        },
+        {
+          "source_id": 2755288109557382016,
+          "G": 17.937057,
+          "sep_arcsec": 59.65872977113557,
+          "col": 6.870711782822045,
+          "row": 3.074262438710198
+        },
+        {
+          "source_id": 2755335152334499968,
+          "G": 16.022745,
+          "sep_arcsec": 65.70514067347892,
+          "col": 7.458392205629062,
+          "row": 7.417022433596227
+        },
+        {
+          "source_id": 2755335148039213056,
+          "G": 18.033785,
+          "sep_arcsec": 72.5641243611283,
+          "col": 6.851962445525168,
+          "row": 8.418221097917272
+        },
+        {
+          "source_id": 2755335324133382656,
+          "G": 19.721874,
+          "sep_arcsec": 75.51169805411799,
+          "col": 4.845280834331495,
+          "row": 9.041289641629941
+        },
+        {
+          "source_id": 2755335014895134464,
+          "G": 20.369757,
+          "sep_arcsec": 76.96612147918142,
+          "col": 0.8232529176834507,
+          "row": 5.697747319041678
+        }
+      ],
+      "n_transits": 7,
+      "dipole_ratio_neg_over_pos": 0.4805825354127178,
+      "centroid_diff_colrow": [
+        4.208584217728619,
+        5.048883449242545
+      ],
+      "centroid_oot_colrow": [
+        4.993926093503336,
+        5.31710561816184
+      ],
+      "aperture_depth_ppm": 231.94421811709583,
+      "diff_centroid_offset_from_target_arcsec": 10.921064215821835,
+      "pos_corr": {
+        "ok": true,
+        "pos1": {
+          "jump_px": 0.0018655170977146945,
+          "err_px": 0.003075838789885341,
+          "z": 0.6065067856772285
+        },
+        "pos2": {
+          "jump_px": 0.006514384846215471,
+          "err_px": 0.004654130140039717,
+          "z": 1.3996997613306703
+        }
+      },
+      "pixel_model": {
+        "backend": "gpu",
+        "n_cadences": 2816,
+        "n_in_transit": 414,
+        "n_in_win": 59,
+        "t_exp_d": {
+          "_array_shape": [
+            2816
+          ],
+          "min": 0.0013888641260564327,
+          "max": 0.0013888641260564327
+        },
+        "in_tr": {
+          "_array_shape": [
+            2816
+          ],
+          "min": 0.0,
+          "max": 1.0
+        },
+        "v_h": [
+          1418250.6559103113,
+          0.0030305586752973077,
+          0.06311568329251296,
+          0.009912078857776462,
+          108.37963280365877,
+          9.3043026384099,
+          276.0562930656366,
+          8.214464279531992,
+          0.3653065417091751,
+          0.16742249992528502
+        ],
+        "P_hosts": {
+          "_array_shape": [
+            10,
+            121
+          ],
+          "min": 3.124765215591135e-13,
+          "max": 4881.45457751936
+        },
+        "host_flux": [
+          22373.694338153146,
+          1.0323945437224629,
+          2.6524505778743217,
+          0.8672519811176141,
+          65.19130886738584,
+          15.30638033732011,
+          89.24775504612293,
+          14.001717163543848,
+          2.957642652370227,
+          1.6285177653348546
+        ],
+        "prf_sigma_pix": 0.72,
+        "host_depth": [
+          0.00015735601612918435,
+          3.280319524430753,
+          0.31201506596570655,
+          0.24458166860848857,
+          0.0011728712357782106,
+          0.004997587568825939,
+          -0.001746238762926568,
+          -0.012607723356438841,
+          -0.03312392524495645,
+          0.13765907979979217
+        ],
+        "host_depth_phys": [
+          0.00015735601612918435,
+          1.0,
+          0.31201506596570655,
+          0.24458166860848857,
+          0.0011728712357782106,
+          0.004997587568825939,
+          0.0,
+          0.0,
+          0.0,
+          0.13765907979979217
+        ],
+        "host_dlogL": [
+          7.26925731391509,
+          3.4883314823129106,
+          1.2719169750576553,
+          0.12273909057171065,
+          0.03086161802871645,
+          0.048103314163940904,
+          0.0,
+          0.0,
+          0.0,
+          0.6567406404840371
+        ],
+        "host_dlogL_free": [
+          7.269257313915091,
+          6.7503352165836175,
+          1.271916975057655,
+          0.12273909057171065,
+          0.03086161802871645,
+          0.048103314163940904,
+          0.1742509868038871,
+          0.27028561496984216,
+          0.08296814619938732,
+          0.656740640484037
+        ],
+        "host_chi2": [
+          52181.584806473686,
+          52189.146658136895,
+          52193.5794871514,
+          52195.87784292038,
+          52196.06159786547,
+          52196.02711447319,
+          52196.12332110152,
+          52196.12332110152,
+          52196.12332110152,
+          52194.80983982055
+        ],
+        "chi2_null": 52196.12332110152,
+        "best_host": 0,
+        "best_host_margin": 3.7809258316021794,
+        "null_false_neb_rate": 0.02,
+        "null_dll_p95_by_host": [
+          0.8092101574364137,
+          0.435066583718507,
+          0.6131760038346178,
+          0.8061278163970474,
+          1.3875092691744215,
+          1.5531981523620844,
+          0.9230814622269369,
+          0.9841397320697283,
+          1.0282332201172908,
+          0.9272156541329439
+        ],
+        "n_null_epochs": 200,
+        "cov": {
+          "model": "lw",
+          "lw_alpha": 0.05,
+          "red_noise_beta2": 1.0
+        },
+        "pos_corr1": {
+          "jump": 0.0017545822306332254,
+          "null_std": 0.05744238453470175,
+          "z": 0.030545079993558724
+        },
+        "pos_corr2": {
+          "jump": 0.006187092058338554,
+          "null_std": 0.08776762724635348,
+          "z": 0.07049401074694785
+        },
+        "pos_corr_max_abs_z": 0.07049401074694785,
+        "dipole_ratio": 0.0,
+        "dipole_raw_ratio": 0.4198744661328848,
+        "dipole_sum_pos": 0.0,
+        "dipole_sum_neg": 0.0,
+        "dipole_n_sig_pix": 0,
+        "pointing_dipole_flag": false,
+        "diff_image": {
+          "_array_shape": [
+            11,
+            11
+          ],
+          "min": -0.22461269198769884,
+          "max": 1.5302512630582896
+        },
+        "_parity_replay": {
+          "max_abs_dlogL": 8.881784197001252e-15,
+          "max_abs_depth": 3.552713678800501e-15,
+          "backend_gpu": "gpu",
+          "best_host_cpu": 0
+        }
+      }
+    },
+    {
+      "sector": 70,
+      "slice_only": false,
+      "hosts": [
+        {
+          "source_id": 2755335049255477504,
+          "G": 10.024894,
+          "sep_arcsec": 0.07740505199425173,
+          "col": 4.892820858645574,
+          "row": 5.878208691210478
+        },
+        {
+          "source_id": 2755335049255477376,
+          "G": 20.864624,
+          "sep_arcsec": 2.4274015109733864,
+          "col": 4.9313528493539165,
+          "row": 5.748686278348975
+        },
+        {
+          "source_id": 2755335044959992832,
+          "G": 19.84012,
+          "sep_arcsec": 25.070514069113184,
+          "col": 6.0311462613913855,
+          "row": 6.425262523683995
+        },
+        {
+          "source_id": 2755334946176491520,
+          "G": 21.053875,
+          "sep_arcsec": 25.934574228412423,
+          "col": 5.364150693768407,
+          "row": 4.6945600246425805
+        },
+        {
+          "source_id": 2755335117974761728,
+          "G": 16.363764,
+          "sep_arcsec": 44.154851893387224,
+          "col": 3.1161553749330713,
+          "row": 4.560941368818422
+        },
+        {
+          "source_id": 2755288109557382016,
+          "G": 17.937057,
+          "sep_arcsec": 59.65872977113557,
+          "col": 6.892429856576877,
+          "row": 8.08129036769557
+        },
+        {
+          "source_id": 2755335152334499968,
+          "G": 16.022745,
+          "sep_arcsec": 65.70514067347892,
+          "col": 2.6824271829948287,
+          "row": 8.148397664944888
+        },
+        {
+          "source_id": 2755335148039213056,
+          "G": 18.033785,
+          "sep_arcsec": 72.5641243611283,
+          "col": 1.721322666286933,
+          "row": 7.471638351179747
+        },
+        {
+          "source_id": 2755335324133382656,
+          "G": 19.721874,
+          "sep_arcsec": 75.51169805411799,
+          "col": 1.1458665389679785,
+          "row": 5.526587822226679
+        },
+        {
+          "source_id": 2755335014895134464,
+          "G": 20.369757,
+          "sep_arcsec": 76.96612147918142,
+          "col": 4.435038941929745,
+          "row": 2.1360367487317196
+        }
+      ],
+      "n_transits": 6,
+      "dipole_ratio_neg_over_pos": 0.4356499087725125,
+      "centroid_diff_colrow": [
+        5.001046031228477,
+        6.3306254734237335
+      ],
+      "centroid_oot_colrow": [
+        5.2374947468421995,
+        6.0112220400554195
+      ],
+      "aperture_depth_ppm": 134.00567639379548,
+      "diff_centroid_offset_from_target_arcsec": 9.433842545494752,
+      "pos_corr": {
+        "ok": true,
+        "pos1": {
+          "jump_px": -5.107331294938039e-05,
+          "err_px": 0.0011235550791958222,
+          "z": -0.045456884041622424
+        },
+        "pos2": {
+          "jump_px": -8.557387762000296e-05,
+          "err_px": 0.0011023516180295224,
+          "z": -0.07762847735731375
+        }
+      },
+      "pixel_model": {
+        "backend": "gpu",
+        "n_cadences": 2220,
+        "n_in_transit": 356,
+        "n_in_win": 59,
+        "t_exp_d": {
+          "_array_shape": [
+            2220
+          ],
+          "min": 0.0013888911344110966,
+          "max": 0.0013888911344110966
+        },
+        "in_tr": {
+          "_array_shape": [
+            2220
+          ],
+          "min": 0.0,
+          "max": 1.0
+        },
+        "v_h": [
+          1190891.8344028608,
+          0.002532450509290308,
+          0.030341012156779142,
+          0.003235080418842408,
+          110.23857563913421,
+          4.407640997858055,
+          303.40854363082946,
+          8.695832958692911,
+          0.7101424180646991,
+          0.10503790162508232
+        ],
+        "P_hosts": {
+          "_array_shape": [
+            10,
+            121
+          ],
+          "min": 4.620296271637543e-13,
+          "max": 4441.725434907369
+        },
+        "host_flux": [
+          19428.90424463947,
+          0.8965124145129317,
+          2.3033392479702908,
+          0.7531056535609613,
+          56.61093239337191,
+          13.291778881536862,
+          77.50110735549161,
+          12.158833401380685,
+          2.568362426618636,
+          1.4141748450290537
+        ],
+        "prf_sigma_pix": 0.72,
+        "host_depth": [
+          0.00016379849155831325,
+          3.5927308979579293,
+          0.5806750446311502,
+          4.025521950148833,
+          0.003284764174710426,
+          -0.032320417111643344,
+          0.005037911275437379,
+          -0.00038029875692225507,
+          -0.07609777521021616,
+          0.03623955717494745
+        ],
+        "host_depth_phys": [
+          0.00016379849155831325,
+          1.0,
+          0.5806750446311502,
+          1.0,
+          0.003284764174710426,
+          0.0,
+          0.005037911275437379,
+          0.0,
+          0.0,
+          0.03623955717494745
+        ],
+        "host_dlogL": [
+          5.687378287779385,
+          2.788258905796789,
+          1.8210270239917479,
+          4.06030354165671,
+          0.21172004925362514,
+          0.0,
+          1.370720277780601,
+          0.0,
+          0.0,
+          0.024554540075661713
+        ],
+        "host_dlogL_free": [
+          5.687378287779384,
+          5.818490735293862,
+          1.8210270239917479,
+          9.33145747965573,
+          0.21172004925362511,
+          0.8195588232364713,
+          1.370720277780601,
+          0.00022386232122163785,
+          0.7319971275099453,
+          0.02455454007566171
+        ],
+        "host_chi2": [
+          45194.00423527172,
+          45199.802474035685,
+          45201.73693779929,
+          45197.25838476396,
+          45204.95555174877,
+          45205.378991847276,
+          45202.637551291715,
+          45205.378991847276,
+          45205.378991847276,
+          45205.329882767124
+        ],
+        "chi2_null": 45205.378991847276,
+        "best_host": 0,
+        "best_host_margin": 1.627074746122675,
+        "null_false_neb_rate": 0.0,
+        "null_dll_p95_by_host": [
+          3.112327361152333,
+          0.8599534344546665,
+          1.114013540608497,
+          0.8192764452995065,
+          0.8842969226363273,
+          0.41137227947895133,
+          1.095140413468012,
+          1.1975242345986312,
+          1.0320850154204604,
+          1.7870484101169584
+        ],
+        "n_null_epochs": 200,
+        "cov": {
+          "model": "lw",
+          "lw_alpha": 0.05,
+          "red_noise_beta2": 1.0
+        },
+        "pos_corr1": {
+          "jump": -5.162554896921863e-05,
+          "null_std": 0.017844315600182153,
+          "z": -0.00289310893877553
+        },
+        "pos_corr2": {
+          "jump": -9.680770111858417e-05,
+          "null_std": 0.017991312515295843,
+          "z": -0.005380802597713772
+        },
+        "pos_corr_max_abs_z": 0.005380802597713772,
+        "dipole_ratio": 0.0,
+        "dipole_raw_ratio": 0.44539491663207553,
+        "dipole_sum_pos": 0.5499936533491891,
+        "dipole_sum_neg": 0.0,
+        "dipole_n_sig_pix": 2,
+        "pointing_dipole_flag": false,
+        "diff_image": {
+          "_array_shape": [
+            11,
+            11
+          ],
+          "min": -0.48181922377457875,
+          "max": 1.2732953166902619
+        },
+        "_parity_replay": {
+          "max_abs_dlogL": 2.042810365310288e-14,
+          "max_abs_depth": 6.217248937900877e-15,
+          "backend_gpu": "gpu",
+          "best_host_cpu": 0
+        }
+      }
+    },
+    {
+      "sector": 84,
+      "slice_only": false,
+      "hosts": [
+        {
+          "source_id": 2755335049255477504,
+          "G": 10.024894,
+          "sep_arcsec": 0.07740505199425173,
+          "col": 4.689151659160172,
+          "row": 4.804457413835897
+        },
+        {
+          "source_id": 2755335049255477376,
+          "G": 20.864624,
+          "sep_arcsec": 2.4274015109733864,
+          "col": 4.545382879686072,
+          "row": 4.765754942898204
+        },
+        {
+          "source_id": 2755335044959992832,
+          "G": 19.84012,
+          "sep_arcsec": 25.070514069113184,
+          "col": 5.134304286317988,
+          "row": 3.623934048310593
+        },
+        {
+          "source_id": 2755334946176491520,
+          "G": 21.053875,
+          "sep_arcsec": 25.934574228412423,
+          "col": 3.3764602831495623,
+          "row": 4.336229549444545
+        },
+        {
+          "source_id": 2755335117974761728,
+          "G": 16.363764,
+          "sep_arcsec": 44.154851893387224,
+          "col": 3.4979768407492022,
+          "row": 6.650381209567257
+        },
+        {
+          "source_id": 2755288109557382016,
+          "G": 17.937057,
+          "sep_arcsec": 59.65872977113557,
+          "col": 6.790994107001914,
+          "row": 2.713194233053953
+        },
+        {
+          "source_id": 2755335152334499968,
+          "G": 16.022745,
+          "sep_arcsec": 65.70514067347892,
+          "col": 7.352926052215011,
+          "row": 7.042327176535059
+        },
+        {
+          "source_id": 2755335148039213056,
+          "G": 18.033785,
+          "sep_arcsec": 72.5641243611283,
+          "col": 6.748772409181598,
+          "row": 8.041459705829366
+        },
+        {
+          "source_id": 2755335324133382656,
+          "G": 19.721874,
+          "sep_arcsec": 75.51169805411799,
+          "col": 4.752940053310545,
+          "row": 8.66182954351312
+        },
+        {
+          "source_id": 2755335014895134464,
+          "G": 20.369757,
+          "sep_arcsec": 76.96612147918142,
+          "col": 0.7713256050903703,
+          "row": 5.32953774804619
+        }
+      ],
+      "n_transits": 6,
+      "dipole_ratio_neg_over_pos": 0.6154311857565822,
+      "centroid_diff_colrow": [
+        3.946741364569961,
+        4.5931998598007535
+      ],
+      "centroid_oot_colrow": [
+        4.960604213177425,
+        5.034279451135933
+      ],
+      "aperture_depth_ppm": 175.75327993475165,
+      "diff_centroid_offset_from_target_arcsec": 14.973324668958698,
+      "pos_corr": {
+        "ok": true,
+        "pos1": {
+          "jump_px": 0.00029581856943255297,
+          "err_px": 0.002362840444234092,
+          "z": 0.12519616809269646
+        },
+        "pos2": {
+          "jump_px": 0.00030311901562044344,
+          "err_px": 0.005304197263120109,
+          "z": 0.05714701029843271
+        }
+      },
+      "pixel_model": {
+        "backend": "gpu",
+        "n_cadences": 2223,
+        "n_in_transit": 354,
+        "n_in_win": 59,
+        "t_exp_d": {
+          "_array_shape": [
+            2223
+          ],
+          "min": 0.001388869946822524,
+          "max": 0.001388869946822524
+        },
+        "in_tr": {
+          "_array_shape": [
+            2223
+          ],
+          "min": 0.0,
+          "max": 1.0
+        },
+        "v_h": [
+          1457858.7301816512,
+          0.0031467927309887745,
+          0.08065498988458183,
+          0.00941965221045772,
+          99.75843851915607,
+          8.454457988549432,
+          260.75359152829105,
+          7.217325797644534,
+          0.32185224358414743,
+          0.10887941647723226
+        ],
+        "P_hosts": {
+          "_array_shape": [
+            10,
+            121
+          ],
+          "min": 6.075684456308154e-13,
+          "max": 4736.468672684724
+        },
+        "host_flux": [
+          22578.7906127411,
+          1.0418583484755892,
+          2.67676519144813,
+          0.8752019489578796,
+          65.78890774319659,
+          15.4466916125688,
+          90.06587572832446,
+          14.13006878865656,
+          2.9847549155662585,
+          1.6434461415664416
+        ],
+        "prf_sigma_pix": 0.72,
+        "host_depth": [
+          0.00011736448921067233,
+          2.7343480728417506,
+          0.11070176696247386,
+          2.216022422992048,
+          -0.005799607263222679,
+          -0.010446017914092493,
+          -0.0005214553893708824,
+          0.01981704181863798,
+          0.057852243577971585,
+          0.2429063257756926
+        ],
+        "host_depth_phys": [
+          0.00011736448921067233,
+          1.0,
+          0.11070176696247386,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.01981704181863798,
+          0.057852243577971585,
+          0.2429063257756926
+        ],
+        "host_dlogL": [
+          3.5543659043617883,
+          2.4889847170374884,
+          0.17494986562539813,
+          5.7221743811159484,
+          0.0,
+          0.0,
+          0.0,
+          0.5016805088844112,
+          0.19066466704240245,
+          1.1370948714148386
+        ],
+        "host_dlogL_free": [
+          3.5543659043617883,
+          4.1643670397876384,
+          0.1749498656253981,
+          8.187596574003535,
+          0.5939092361014557,
+          0.16329036858040616,
+          0.012549831246448484,
+          0.5016805088844112,
+          0.19066466704240248,
+          1.1370948714148386
+        ],
+        "host_chi2": [
+          45310.31446631102,
+          45312.44522868567,
+          45317.073298388495,
+          45305.97884935751,
+          45317.423198119744,
+          45317.423198119744,
+          45317.423198119744,
+          45316.41983710198,
+          45317.04186878566,
+          45315.14900837691
+        ],
+        "chi2_null": 45317.423198119744,
+        "best_host": 3,
+        "best_host_margin": 2.16780847675416,
+        "null_false_neb_rate": 0.0,
+        "null_dll_p95_by_host": [
+          1.7712831539300335,
+          0.7086263721919386,
+          0.7458145585516358,
+          1.0208368187954484,
+          0.9172791932154549,
+          0.9243107671720233,
+          0.6672182057176346,
+          1.9894325453756736,
+          2.2666871269768327,
+          6.592737440815501
+        ],
+        "n_null_epochs": 200,
+        "cov": {
+          "model": "lw",
+          "lw_alpha": 0.05,
+          "red_noise_beta2": 1.0
+        },
+        "pos_corr1": {
+          "jump": 0.00027667089090673697,
+          "null_std": 0.03987085092739615,
+          "z": 0.006939176979456695
+        },
+        "pos_corr2": {
+          "jump": 0.000255847905494027,
+          "null_std": 0.091442190914433,
+          "z": 0.0027979196794774594
+        },
+        "pos_corr_max_abs_z": 0.006939176979456695,
+        "dipole_ratio": 0.44898557650846044,
+        "dipole_raw_ratio": 0.7190148812191479,
+        "dipole_sum_pos": 0.6245747387708014,
+        "dipole_sum_neg": -0.28042504915962935,
+        "dipole_n_sig_pix": 3,
+        "pointing_dipole_flag": false,
+        "diff_image": {
+          "_array_shape": [
+            11,
+            11
+          ],
+          "min": -0.38682878698672685,
+          "max": 1.1100610256353558
+        },
+        "_parity_replay": {
+          "max_abs_dlogL": 1.9984014443252818e-14,
+          "max_abs_depth": 3.1086244689504383e-15,
+          "backend_gpu": "gpu",
+          "best_host_cpu": 3
+        }
+      }
+    }
+  ],
+  "pixel_summary": {
+    "n_tpf_sectors": 4,
+    "summed_host_dlogL": [
+      20.305352257654608,
+      10.851883146735759,
+      4.6763410611785075,
+      10.432706476472417,
+      0.6353887382963297,
+      0.048103314163940904,
+      3.143862908007531,
+      0.5188485974847945,
+      0.19066466704240245,
+      1.8367093708525442
+    ],
+    "best_host_multi_sector": 0,
+    "best_host_margin_multi_sector": 9.45346911091885,
+    "n_sectors_target_best": 3,
+    "max_pos_corr_z_any_sector": 0.07049401074694785,
+    "max_dipole_raw_ratio_any_sector": 0.7190148812191479
+  },
+  "multiplicity": {
+    "n_planets_incl_candidate": 3,
+    "boost_used": 25.0,
+    "basis": "Lissauer+2012 / Guerrero+2021 conservative multi-planet FP-rate reduction"
+  },
+  "smc_inputs": {
+    "n_tpf_suffstats": 4,
+    "n_neighbors": 14,
+    "n_neighbors_pixel_hosts": 9,
+    "stellar": {
+      "mass_msun": 1.1031831333214774,
+      "radius_rsun": 0.968041,
+      "teff_k": 5991.0,
+      "tmag": 9.59055,
+      "gmag": 10.024894,
+      "dist_pc": 116.88026738785359,
+      "ruwe": 1.0412581,
+      "b_gal_deg": -49.861600010458794
+    },
+    "n_imaging_curves": 2,
+    "rv_constraint": null
+  },
+  "smc": {
+    "backend": "gpu",
+    "FPP_raw": 0.0026247896320698433,
+    "NFPP_raw": 2.721544698279367e-09,
+    "FPP_astro_only": 0.0026247896274074894,
+    "FPP_multiplicity_boosted": 0.00010528090350776786,
+    "multiplicity_prior_boost": 25.0,
+    "mc_upper_95_FPP": 0.003189914650043704,
+    "mc_upper_95_NFPP": 2.932940008753154e-09,
+    "FPP_replicates": [
+      0.0025923248317613057,
+      0.001432195276086179,
+      0.0020522920266538014,
+      0.0030258678830908936,
+      0.004002118981897285,
+      0.002471268448929864,
+      0.0034637440006886067,
+      0.001958505607450811
+    ],
+    "logZ_by_scenario": {
+      "TP": {
+        "mean": 24.973407979980237,
+        "std": 0.10243236144380047,
+        "replicates": [
+          24.95113798539682,
+          25.021611924761526,
+          24.853993375283064,
+          25.02227904250153,
+          25.142240865037074,
+          24.87469446290119,
+          24.872890220240645,
+          25.048415963720046
+        ],
+        "prior": 0.0195,
+        "posterior_prob": 0.9880108391027465,
+        "n_stages": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13
+        ],
+        "mh_accept": 0.23333489833733975
+      },
+      "EB": {
+        "mean": 0.12673750630991398,
+        "std": 0.40840133012514607,
+        "replicates": [
+          -0.18051122157365818,
+          -0.2260680953988059,
+          -0.2916782984366275,
+          0.724550427393762,
+          0.5459722154678808,
+          -0.2221129165596043,
+          0.4634026382963725,
+          0.2003453012899925
+        ],
+        "prior": 0.005070000000000001,
+        "posterior_prob": 4.418910895852771e-12,
+        "n_stages": [
+          20,
+          21,
+          20,
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        "mh_accept": 0.14888846261160713
+      },
+      "EBx2P": {
+        "mean": 7.4161734470214675,
+        "std": 1.1517519862323882,
+        "replicates": [
+          7.007306786583909,
+          9.082630652965522,
+          8.994527255841788,
+          6.539444687565995,
+          6.696312522433446,
+          7.789374595427578,
+          5.860236997512414,
+          7.35955407784109
+        ],
+        "prior": 0.0027300000000000002,
+        "posterior_prob": 6.035189570329945e-09,
+        "n_stages": [
+          24,
+          24,
+          24,
+          24,
+          23,
+          24,
+          23,
+          24
+        ],
+        "mh_accept": 0.16280924479166667
+      },
+      "PTP": {
+        "mean": 21.355194901193645,
+        "std": 0.3338862390755348,
+        "replicates": [
+          20.842392389804715,
+          21.384979546363066,
+          21.26997727649104,
+          21.352821655272493,
+          21.121154712896903,
+          21.646987338325182,
+          21.95644948056533,
+          21.26679680983042
+        ],
+        "prior": 0.0052499999999999995,
+        "posterior_prob": 0.007654396045280213,
+        "n_stages": [
+          16,
+          15,
+          15,
+          16,
+          15,
+          15,
+          16,
+          15
+        ],
+        "mh_accept": 0.16334960937499998
+      },
+      "PEB": {
+        "mean": -3.8139668859939837,
+        "std": 0.4778650508386928,
+        "replicates": [
+          -4.750061036648362,
+          -4.00628563077278,
+          -3.6665225840557474,
+          -3.5268205342213648,
+          -3.572262230669619,
+          -4.090940008291729,
+          -3.1493285809921554,
+          -3.7495144823001105
+        ],
+        "prior": 0.001365,
+        "posterior_prob": 2.3944529180836545e-14,
+        "n_stages": [
+          24,
+          23,
+          25,
+          23,
+          25,
+          24,
+          24,
+          24
+        ],
+        "mh_accept": 0.13258018250396286
+      },
+      "PEBx2P": {
+        "mean": 3.2136033067422325,
+        "std": 1.5597826595860738,
+        "replicates": [
+          3.3544869925582717,
+          1.0074687893898968,
+          1.955876272904054,
+          2.999956128692099,
+          3.799516031823253,
+          5.978778983702582,
+          4.426494682634988,
+          2.1862485722327145
+        ],
+        "prior": 0.0007349999999999999,
+        "posterior_prob": 4.1917060032499136e-11,
+        "n_stages": [
+          28,
+          27,
+          27,
+          28,
+          28,
+          28,
+          26,
+          28
+        ],
+        "mh_accept": 0.13521566798544338
+      },
+      "STP": {
+        "mean": 19.08938769368092,
+        "std": 0.9876032288004465,
+        "replicates": [
+          19.395443836736465,
+          17.725604463389455,
+          18.50811556762805,
+          19.684226249587752,
+          20.476848802714144,
+          17.84072351037929,
+          19.92166368069339,
+          19.16247543831882
+        ],
+        "prior": 0.0052499999999999995,
+        "posterior_prob": 0.001038631623316312,
+        "n_stages": [
+          15,
+          15,
+          16,
+          15,
+          16,
+          15,
+          15,
+          15
+        ],
+        "mh_accept": 0.12351470947265625
+      },
+      "SEB": {
+        "mean": 8.832779932141126,
+        "std": 0.5599231392715643,
+        "replicates": [
+          8.37598946740331,
+          9.480936906247791,
+          8.61675673327621,
+          9.518472458722155,
+          7.9362544293883,
+          9.136584532712684,
+          9.073034126655898,
+          8.524210802722664
+        ],
+        "prior": 0.001365,
+        "posterior_prob": 7.767821097303536e-09,
+        "n_stages": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          23,
+          22,
+          22
+        ],
+        "mh_accept": 0.16910366616230238
+      },
+      "SEBx2P": {
+        "mean": 13.225911378756079,
+        "std": 0.41756400995744763,
+        "replicates": [
+          13.14470157616082,
+          13.137446336700084,
+          13.352518986863126,
+          14.007821735215355,
+          13.4487884221323,
+          12.521825115295012,
+          13.090603158539363,
+          13.10358569914257
+        ],
+        "prior": 0.0007349999999999999,
+        "posterior_prob": 3.1535231972594686e-07,
+        "n_stages": [
+          22,
+          23,
+          23,
+          22,
+          22,
+          22,
+          22,
+          23
+        ],
+        "mh_accept": 0.15729637899888835
+      },
+      "DTP": {
+        "mean": 21.115989143963485,
+        "std": 0.1678880257779267,
+        "replicates": [
+          20.961058068424165,
+          20.955105720532508,
+          20.976762208265484,
+          21.147813594027355,
+          21.2839015138156,
+          21.411460794821565,
+          21.022707541085964,
+          21.169103710735246
+        ],
+        "prior": 0.0015749999999999998,
+        "posterior_prob": 0.0017099752199035965,
+        "n_stages": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "mh_accept": 0.222015380859375
+      },
+      "DEB": {
+        "mean": -4.290764040185863,
+        "std": 0.5216050904784097,
+        "replicates": [
+          -4.433619527352945,
+          -3.3788466660828123,
+          -4.071413455104383,
+          -4.674762768928335,
+          -3.8358635381860795,
+          -4.5258222857649,
+          -5.059996072903148,
+          -4.345788007164298
+        ],
+        "prior": 0.00040950000000000003,
+        "posterior_prob": 4.514123471453838e-15,
+        "n_stages": [
+          24,
+          27,
+          25,
+          25,
+          25,
+          25,
+          24,
+          24
+        ],
+        "mh_accept": 0.14080398672598377
+      },
+      "DEBx2P": {
+        "mean": 3.072286505704021,
+        "std": 1.7115130156254943,
+        "replicates": [
+          3.1960927270268336,
+          4.073639346320506,
+          2.8596611296998073,
+          0.9684310978884856,
+          3.3469082715104506,
+          3.1935627973076954,
+          0.7673135114135157,
+          6.172683164464873
+        ],
+        "prior": 0.0002205,
+        "posterior_prob": 1.1999634966459435e-11,
+        "n_stages": [
+          28,
+          27,
+          28,
+          27,
+          28,
+          28,
+          27,
+          27
+        ],
+        "mh_accept": 0.15614946960772158
+      },
+      "BTP": {
+        "mean": 23.970827839086184,
+        "std": 0.1702229349845265,
+        "replicates": [
+          23.941972363856596,
+          23.7893310570874,
+          23.86395351755953,
+          24.139115649618276,
+          24.09952179251207,
+          24.244351536382133,
+          23.89832647256395,
+          23.790050323109515
+        ],
+        "prior": 8.098735812749667e-05,
+        "posterior_prob": 0.0015318734631321355,
+        "n_stages": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "mh_accept": 0.13821466619318182
+      },
+      "BEB": {
+        "mean": 21.874663938553397,
+        "std": 0.05964816037390005,
+        "replicates": [
+          21.97583807652077,
+          21.84496623302647,
+          21.85502933957658,
+          21.87222741440089,
+          21.785403696144325,
+          21.93327036483581,
+          21.895436109742963,
+          21.835140274179363
+        ],
+        "prior": 2.1056713113149138e-05,
+        "posterior_prob": 4.856295219388083e-05,
+        "n_stages": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        "mh_accept": 0.18029221754807692
+      },
+      "BEBx2P": {
+        "mean": 20.26856532384358,
+        "std": 0.3419633787277247,
+        "replicates": [
+          20.073556261943267,
+          20.640022136709025,
+          20.230294546692324,
+          19.793200333617918,
+          20.800076428023885,
+          19.99318784714568,
+          20.145529492457463,
+          20.472655544159075
+        ],
+        "prior": 1.1338230137849535e-05,
+        "posterior_prob": 5.3896535135324674e-06,
+        "n_stages": [
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "mh_accept": 0.15973498774509803
+      },
+      "NTP_1": {
+        "mean": 0.25065419927443766,
+        "std": 0.01263724163652375,
+        "replicates": [
+          0.26477116679869894,
+          0.2491940610860386,
+          0.2558130811232653,
+          0.24286802430164656,
+          0.24115729024036447,
+          0.23631653997634405,
+          0.2723585828475139,
+          0.24275484782162948
+        ],
+        "prior": 0.03,
+        "posterior_prob": 2.7992647269122677e-11,
+        "n_stages": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "mh_accept": 0.27971191406249996
+      },
+      "NEB_1": {
+        "mean": 4.606824050416656,
+        "std": 0.04496886904624959,
+        "replicates": [
+          4.638271807909659,
+          4.573968459647805,
+          4.656713428503189,
+          4.551893826879175,
+          4.658955665414776,
+          4.636877372198912,
+          4.562182234845446,
+          4.575729607934283
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 5.678352277663141e-10,
+        "n_stages": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "mh_accept": 0.2652392578125
+      },
+      "NEBx2P_1": {
+        "mean": 2.5721377780645636,
+        "std": 0.07219118461501782,
+        "replicates": [
+          2.652785095825264,
+          2.5322875061685783,
+          2.5147592991959877,
+          2.6016274656986713,
+          2.6872805729024947,
+          2.527156982810018,
+          2.583021806303142,
+          2.4781834956123543
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 3.990374570519074e-11,
+        "n_stages": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "mh_accept": 0.2378369140625
+      },
+      "NTP_2": {
+        "mean": 0.3129821081294353,
+        "std": 0.01389093116117836,
+        "replicates": [
+          0.2988772560375823,
+          0.30573944735337033,
+          0.2915057487234627,
+          0.33223393668617085,
+          0.32668699578300675,
+          0.3180263934001992,
+          0.31078176105712707,
+          0.320005325994563
+        ],
+        "prior": 0.03,
+        "posterior_prob": 2.975554147973728e-11,
+        "n_stages": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "mh_accept": 0.2785400390625
+      },
+      "NEB_2": {
+        "mean": 4.027642291294303,
+        "std": 0.056982310144340034,
+        "replicates": [
+          3.9738409481851216,
+          4.026319585828876,
+          4.02979727999007,
+          4.024800110550665,
+          4.042696818748202,
+          3.9776119737885196,
+          3.9925093646635883,
+          4.153562248599382
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 3.173853254018235e-10,
+        "n_stages": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        "mh_accept": 0.2623046875
+      },
+      "NEBx2P_2": {
+        "mean": 1.5298426336559772,
+        "std": 0.0318679789634401,
+        "replicates": [
+          1.5421818901428876,
+          1.5106485906332106,
+          1.5061996340672685,
+          1.4933686551751526,
+          1.5326018268952817,
+          1.5080006202081,
+          1.588863409516824,
+          1.5568764426090924
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 1.4083921999362648e-11,
+        "n_stages": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "mh_accept": 0.22192871093750002
+      },
+      "NTP_3": {
+        "mean": 0.30597810922867275,
+        "std": 0.01460909979509512,
+        "replicates": [
+          0.298195099070262,
+          0.3206725196862257,
+          0.2819549736484426,
+          0.30365413398921515,
+          0.32289796138242455,
+          0.3213565665601523,
+          0.2957084406228274,
+          0.3033851788698323
+        ],
+        "prior": 0.03,
+        "posterior_prob": 2.954928831187249e-11,
+        "n_stages": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "mh_accept": 0.2798828125
+      },
+      "NEB_3": {
+        "mean": 5.518106778986656,
+        "std": 0.07419823948730199,
+        "replicates": [
+          5.647029058069657,
+          5.425136513825754,
+          5.533924510352087,
+          5.431994772774922,
+          5.557644692817506,
+          5.5608920684754795,
+          5.5171688095011655,
+          5.471063806076679
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 1.4165500712658086e-09,
+        "n_stages": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6
+        ],
+        "mh_accept": 0.26426025390625
+      },
+      "NEBx2P_3": {
+        "mean": 3.504040665970756,
+        "std": 0.03801507549004743,
+        "replicates": [
+          3.4984520929605036,
+          3.481464975187488,
+          3.4465015647377877,
+          3.515926015119873,
+          3.556184498406224,
+          3.5542687958576247,
+          3.4743752251167983,
+          3.505152160379752
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 1.0125594466662853e-10,
+        "n_stages": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mh_accept": 0.22817382812499998
+      },
+      "NTP_4": {
+        "mean": -0.12362076476261774,
+        "std": 0.016085618682575145,
+        "replicates": [
+          -0.13534256175429338,
+          -0.1446017797750878,
+          -0.12177294947658535,
+          -0.12198060195712035,
+          -0.11935902254931108,
+          -0.10024134585557398,
+          -0.14102079079007002,
+          -0.10464706594289996
+        ],
+        "prior": 0.03,
+        "posterior_prob": 1.9242526933984374e-11,
+        "n_stages": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2
+        ],
+        "mh_accept": 0.2639078776041667
+      },
+      "NEB_4": {
+        "mean": -1.550433733669602,
+        "std": 0.045767488706666186,
+        "replicates": [
+          -1.5182521701181457,
+          -1.5849606586923999,
+          -1.5653594208250388,
+          -1.5752489647562964,
+          -1.5271961390865725,
+          -1.4783356639271563,
+          -1.5299392059102237,
+          -1.6241776460409811
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 1.2040042401822367e-12,
+        "n_stages": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "mh_accept": 0.22801920572916667
+      },
+      "NEBx2P_4": {
+        "mean": -2.7950206899389496,
+        "std": 0.03810988025776201,
+        "replicates": [
+          -2.7702169921327,
+          -2.7998403971306765,
+          -2.7732613879356407,
+          -2.7963406509509774,
+          -2.835298078853798,
+          -2.7417920769779824,
+          -2.8615382539723813,
+          -2.7818776815574404
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 1.8659743036743523e-13,
+        "n_stages": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          10
+        ],
+        "mh_accept": 0.23040305397727273
+      },
+      "NTP_5": {
+        "mean": -0.5538770082787188,
+        "std": 0.015373923409447437,
+        "replicates": [
+          -0.5689655406733349,
+          -0.5773020868269638,
+          -0.5444116337404488,
+          -0.5385016600838979,
+          -0.5500167893946646,
+          -0.542356196925609,
+          -0.5689265121188694,
+          -0.5405356464659619
+        ],
+        "prior": 0.03,
+        "posterior_prob": 1.2513840789448388e-11,
+        "n_stages": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2
+        ],
+        "mh_accept": 0.27207438151041663
+      },
+      "NEB_5": {
+        "mean": -2.200930836459023,
+        "std": 0.06191856085847214,
+        "replicates": [
+          -2.2569303106286105,
+          -2.0923254643151363,
+          -2.16458099793478,
+          -2.1454038112915397,
+          -2.2280579570467003,
+          -2.2725073295851876,
+          -2.206575298551064,
+          -2.241065522319164
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 6.27347115870399e-13,
+        "n_stages": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "mh_accept": 0.24249877929687497
+      },
+      "NEBx2P_5": {
+        "mean": -2.5453093588768123,
+        "std": 0.04823604355851326,
+        "replicates": [
+          -2.534385762787922,
+          -2.555549854408228,
+          -2.612478468582024,
+          -2.604208203726923,
+          -2.520620193276586,
+          -2.5612693226182,
+          -2.4726025649185708,
+          -2.5013605006960455
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 2.391962786675413e-13,
+        "n_stages": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "mh_accept": 0.2437774658203125
+      },
+      "NTP_6": {
+        "mean": -0.059560540095787484,
+        "std": 0.010654503676623841,
+        "replicates": [
+          -0.04900734429491127,
+          -0.05884645262947874,
+          -0.0587277781940756,
+          -0.048869819641218726,
+          -0.06838987555969034,
+          -0.07668797422166929,
+          -0.0677613596153579,
+          -0.04819371660989802
+        ],
+        "prior": 0.03,
+        "posterior_prob": 2.051025697735627e-11,
+        "n_stages": [
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          3
+        ],
+        "mh_accept": 0.250274658203125
+      },
+      "NEB_6": {
+        "mean": -2.2483110164842213,
+        "std": 0.03795870492326908,
+        "replicates": [
+          -2.2322277019125414,
+          -2.2513032714082444,
+          -2.2163780911263116,
+          -2.335535525022305,
+          -2.2225871602396055,
+          -2.2414636274012247,
+          -2.2582548449627096,
+          -2.228737909800828
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 5.98276052455372e-13,
+        "n_stages": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "mh_accept": 0.23140625
+      },
+      "NEBx2P_6": {
+        "mean": -2.7523841341308715,
+        "std": 0.055999746663212856,
+        "replicates": [
+          -2.7602112677398365,
+          -2.6795017294713466,
+          -2.7438047490033943,
+          -2.7127471641044245,
+          -2.872363501017812,
+          -2.7685231772412235,
+          -2.743918127644858,
+          -2.738003356824076
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 1.9493935692458665e-13,
+        "n_stages": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          10
+        ],
+        "mh_accept": 0.22157337535511362
+      },
+      "NTP_7": {
+        "mean": -0.004654376757811218,
+        "std": 0.012600057702761345,
+        "replicates": [
+          0.018341754408096378,
+          -0.0006383920804822196,
+          -0.014296685843968149,
+          0.0005062816177510143,
+          -0.019139291216328402,
+          -0.019236337945621962,
+          -0.00016863141437895024,
+          -0.0026037115875574557
+        ],
+        "prior": 0.03,
+        "posterior_prob": 2.1674019611963783e-11,
+        "n_stages": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "mh_accept": 0.2730712890625
+      },
+      "NEB_7": {
+        "mean": -1.5907033275982982,
+        "std": 0.06577953357964049,
+        "replicates": [
+          -1.715439376713718,
+          -1.566313183220159,
+          -1.6129288334565528,
+          -1.6327975293766999,
+          -1.5830069659168409,
+          -1.5077362320488792,
+          -1.5206277823060974,
+          -1.5867767177474397
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 1.1571080677357104e-12,
+        "n_stages": [
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "mh_accept": 0.23901105608258927
+      },
+      "NEBx2P_7": {
+        "mean": -2.2367540839969395,
+        "std": 0.05463298101358511,
+        "replicates": [
+          -2.1988234286315613,
+          -2.3182839394262844,
+          -2.1862095370614467,
+          -2.2420591773986827,
+          -2.2640932432527014,
+          -2.150845545114347,
+          -2.2787812425289857,
+          -2.2549365585615098
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 3.268795898215558e-13,
+        "n_stages": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "mh_accept": 0.24480285644531252
+      },
+      "NTP_8": {
+        "mean": -0.09138193563273778,
+        "std": 0.010592737298911286,
+        "replicates": [
+          -0.10693702040339037,
+          -0.08860666570143216,
+          -0.07934685773076389,
+          -0.093321438318692,
+          -0.08075970364314511,
+          -0.08103206405248287,
+          -0.10051190040671809,
+          -0.10053983480527773
+        ],
+        "prior": 0.03,
+        "posterior_prob": 1.987367277108466e-11,
+        "n_stages": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "mh_accept": 0.27613525390625
+      },
+      "NEB_8": {
+        "mean": -1.335567943217956,
+        "std": 0.02339949855667321,
+        "replicates": [
+          -1.3025523688085823,
+          -1.3574602188737463,
+          -1.3029887148200991,
+          -1.3542487352174435,
+          -1.3274888073792726,
+          -1.356105388707351,
+          -1.3298684457639265,
+          -1.3538308661732268
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 1.4903028736569481e-12,
+        "n_stages": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "mh_accept": 0.2536767578125
+      },
+      "NEBx2P_8": {
+        "mean": -1.6391067663598426,
+        "std": 0.05042818233495894,
+        "replicates": [
+          -1.5714079307515192,
+          -1.676801698362877,
+          -1.6806468319817238,
+          -1.6834512194192826,
+          -1.5553624401670048,
+          -1.659619904546938,
+          -1.624837043270019,
+          -1.660727062379376
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 5.916000145714838e-13,
+        "n_stages": [
+          5,
+          6,
+          6,
+          6,
+          5,
+          6,
+          5,
+          6
+        ],
+        "mh_accept": 0.25805094401041667
+      },
+      "NTP_9": {
+        "mean": 0.4005498748588291,
+        "std": 0.058230685883786916,
+        "replicates": [
+          0.3789228696427598,
+          0.5046367861399395,
+          0.4674104183016219,
+          0.3746256358323423,
+          0.38130294649788876,
+          0.394414016307123,
+          0.3837927362881022,
+          0.3192935898608553
+        ],
+        "prior": 0.03,
+        "posterior_prob": 3.2592236455359785e-11,
+        "n_stages": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        "mh_accept": 0.273004150390625
+      },
+      "NEB_9": {
+        "mean": 1.8946405828202388,
+        "std": 0.0709005661815751,
+        "replicates": [
+          1.8729759692106365,
+          1.8539991520062733,
+          1.9311220703672776,
+          1.9905677645538669,
+          1.9531348038604222,
+          1.9018663154144742,
+          1.896859729060619,
+          1.7565988580883412
+        ],
+        "prior": 0.0078000000000000005,
+        "posterior_prob": 3.773772757549715e-11,
+        "n_stages": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mh_accept": 0.23701171875
+      },
+      "NEBx2P_9": {
+        "mean": 0.7503673749592563,
+        "std": 0.04471446878348921,
+        "replicates": [
+          0.828820272855185,
+          0.7094099336309965,
+          0.747930853566749,
+          0.7452645958187034,
+          0.7359743665677909,
+          0.8028852481528181,
+          0.736924721903156,
+          0.6957290071786515
+        ],
+        "prior": 0.0042,
+        "posterior_prob": 6.4724522785585335e-12,
+        "n_stages": [
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mh_accept": 0.2255615234375
+      }
+    },
+    "logZ_by_class": {
+      "TP_family": 21.04550622319045,
+      "EB_on_target": 1.5154270754631385,
+      "bound_companion": 16.440653420399023,
+      "background": 14.585053885383054,
+      "neighbor": 1.320173582134244,
+      "FA_ARTIFACT": -5.044975637157284
+    },
+    "fa_artifact": {
+      "log_z": 0.2533417293907516,
+      "log_z_rednoise": 0.2533417293907516,
+      "log_z_incoherent": -134.46648147269687,
+      "n_windows": 30,
+      "const_dll": 27.325258156969223,
+      "scrambled_dll_max": 0.655872993345605
+    },
+    "prior_sensitivity_half_double": {
+      "fpp_by_perturbation": {
+        "tp_x0.5_fp_x2": 0.010409838077372918,
+        "tp_x2_fp_x0.5": 0.00065760917916384,
+        "fp_x2": 0.005234601230985708,
+        "tp_x0.5": 0.005234601230985722,
+        "fp_x0.5": 0.0013142757265741933,
+        "tp_x2": 0.0013142757265741933
+      },
+      "fpp_min": 0.00065760917916384,
+      "fpp_max": 0.010409838077372918
+    },
+    "dominating_alternative": "BTP",
+    "dominating_alternative_prob": 0.0015318734631321355,
+    "p_m2_lt_13mj_tp": 1.0,
+    "validated_classic": true,
+    "validated_prior_robust": true,
+    "blind_zone": {
+      "n_blind": 0.002699578604249889,
+      "area_arcsec2": 24.004087407332527,
+      "dG_max": 8.465176538280293,
+      "crowded": 1.0,
+      "pi_BEB": 3.239494325099867e-05,
+      "pi_BTP": 8.098735812749667e-05
+    },
+    "n_lc_cadences_dropped_tpf_overlap": 48233,
+    "n_rv_datasets": 0,
+    "n_particles": 1024,
+    "n_replicates": 8,
+    "wall_time_s": 386.7866039000219,
+    "peak_vram_mb": 41.73583984375
+  },
+  "three_planet_dynamics_summary": {
+    "mission": "astrocore_v1_lane_e_dynamics_and_ttv_audit",
+    "generated_utc": "2026-12-06T02:15:04Z",
+    "execution_host": "PERTH_LOCAL_PC_ONLY",
+    "compute_mode": "PURE_CPU",
+    "peak_vram_mb": 0.0,
+    "paid_api_spend_usd": 0.0,
+    "total_wall_s": 101.17,
+    "toi4647": {
+      "tic": 303204165,
+      "st_rad_rsun": 0.968041,
+      "st_mass_ticv8_msun": 1.103,
+      "st_mass_solar_sensitivity_msun": 0.95,
+      "st_teff_k": 5991,
+      "planets": [
+        {
+          "name": "TOI-4647_c_cand",
+          "P_d": 3.293051,
+          "T0_bjd": 2459449.84971,
+          "R_re": 1.65,
+          "obs_dur_h": 2.47,
+          "depth_ppm": 245.0
+        },
+        {
+          "name": "TOI-4647.01",
+          "P_d": 8.8346147,
+          "T0_bjd": 2459451.542506,
+          "R_re": 2.539,
+          "obs_dur_h": 3.014,
+          "depth_ppm": 646.1
+        },
+        {
+          "name": "TOI-4647.02",
+          "P_d": 11.0696104,
+          "T0_bjd": 2459451.391313,
+          "R_re": 2.592,
+          "obs_dur_h": 3.168,
+          "depth_ppm": 591.1
+        }
+      ],
+      "transit_duration_coplanarity": [
+        {
+          "planet": "TOI-4647_c_cand",
+          "obs_dur_h": 2.47,
+          "circ_eq_dur_h_M1p103": 2.574,
+          "implied_b_M1p103": 0.282,
+          "circ_eq_dur_h_M0p95": 2.706,
+          "implied_b_M0p95": 0.409,
+          "keplerian_physical_dur_ok": true
+        },
+        {
+          "planet": "TOI-4647.01",
+          "obs_dur_h": 3.014,
+          "circ_eq_dur_h_M1p103": 3.602,
+          "implied_b_M1p103": 0.548,
+          "circ_eq_dur_h_M0p95": 3.786,
+          "implied_b_M0p95": 0.605,
+          "keplerian_physical_dur_ok": true
+        },
+        {
+          "planet": "TOI-4647.02",
+          "obs_dur_h": 3.168,
+          "circ_eq_dur_h_M1p103": 3.885,
+          "implied_b_M1p103": 0.579,
+          "circ_eq_dur_h_M0p95": 4.083,
+          "implied_b_M0p95": 0.631,
+          "keplerian_physical_dur_ok": true
+        }
+      ],
+      "mass_priors_me": {
+        "Chen_Kipping_2017": [
+          3.364,
+          7.0,
+          7.25
+        ],
+        "Otegi_2020_rocky_inner": [
+          5.065,
+          7.584,
+          7.836
+        ],
+        "Heavy_2x_Otegi_stress": [
+          10.13,
+          15.169,
+          15.672
+        ]
+      },
+      "predicted_rv_semi_amplitudes": [
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 1.103,
+          "planets": [
+            {
+              "name": "TOI-4647_c_cand",
+              "P_d": 3.293051,
+              "R_re": 1.65,
+              "M_me": 3.364,
+              "K_rv_ms": 1.354
+            },
+            {
+              "name": "TOI-4647.01",
+              "P_d": 8.8346147,
+              "R_re": 2.539,
+              "M_me": 7.0,
+              "K_rv_ms": 2.028
+            },
+            {
+              "name": "TOI-4647.02",
+              "P_d": 11.0696104,
+              "R_re": 2.592,
+              "M_me": 7.25,
+              "K_rv_ms": 1.949
+            }
+          ]
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.95,
+          "planets": [
+            {
+              "name": "TOI-4647_c_cand",
+              "P_d": 3.293051,
+              "R_re": 1.65,
+              "M_me": 3.364,
+              "K_rv_ms": 1.496
+            },
+            {
+              "name": "TOI-4647.01",
+              "P_d": 8.8346147,
+              "R_re": 2.539,
+              "M_me": 7.0,
+              "K_rv_ms": 2.241
+            },
+            {
+              "name": "TOI-4647.02",
+              "P_d": 11.0696104,
+              "R_re": 2.592,
+              "M_me": 7.25,
+              "K_rv_ms": 2.153
+            }
+          ]
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 1.103,
+          "planets": [
+            {
+              "name": "TOI-4647_c_cand",
+              "P_d": 3.293051,
+              "R_re": 1.65,
+              "M_me": 5.065,
+              "K_rv_ms": 2.039
+            },
+            {
+              "name": "TOI-4647.01",
+              "P_d": 8.8346147,
+              "R_re": 2.539,
+              "M_me": 7.584,
+              "K_rv_ms": 2.197
+            },
+            {
+              "name": "TOI-4647.02",
+              "P_d": 11.0696104,
+              "R_re": 2.592,
+              "M_me": 7.836,
+              "K_rv_ms": 2.106
+            }
+          ]
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 0.95,
+          "planets": [
+            {
+              "name": "TOI-4647_c_cand",
+              "P_d": 3.293051,
+              "R_re": 1.65,
+              "M_me": 5.065,
+              "K_rv_ms": 2.253
+            },
+            {
+              "name": "TOI-4647.01",
+              "P_d": 8.8346147,
+              "R_re": 2.539,
+              "M_me": 7.584,
+              "K_rv_ms": 2.427
+            },
+            {
+              "name": "TOI-4647.02",
+              "P_d": 11.0696104,
+              "R_re": 2.592,
+              "M_me": 7.836,
+              "K_rv_ms": 2.327
+            }
+          ]
+        },
+        {
+          "prior": "Heavy_2x_Otegi_stress",
+          "m_star_msun": 1.103,
+          "planets": [
+            {
+              "name": "TOI-4647_c_cand",
+              "P_d": 3.293051,
+              "R_re": 1.65,
+              "M_me": 10.13,
+              "K_rv_ms": 4.078
+            },
+            {
+              "name": "TOI-4647.01",
+              "P_d": 8.8346147,
+              "R_re": 2.539,
+              "M_me": 15.169,
+              "K_rv_ms": 4.395
+            },
+            {
+              "name": "TOI-4647.02",
+              "P_d": 11.0696104,
+              "R_re": 2.592,
+              "M_me": 15.672,
+              "K_rv_ms": 4.212
+            }
+          ]
+        },
+        {
+          "prior": "Heavy_2x_Otegi_stress",
+          "m_star_msun": 0.95,
+          "planets": [
+            {
+              "name": "TOI-4647_c_cand",
+              "P_d": 3.293051,
+              "R_re": 1.65,
+              "M_me": 10.13,
+              "K_rv_ms": 4.505
+            },
+            {
+              "name": "TOI-4647.01",
+              "P_d": 8.8346147,
+              "R_re": 2.539,
+              "M_me": 15.169,
+              "K_rv_ms": 4.855
+            },
+            {
+              "name": "TOI-4647.02",
+              "P_d": 11.0696104,
+              "R_re": 2.592,
+              "M_me": 15.672,
+              "K_rv_ms": 4.653
+            }
+          ]
+        }
+      ],
+      "analytic_stability": {
+        "Chen_Kipping_2017__Mstar_1.103": {
+          "pairs": [
+            {
+              "pair": "p1-p2",
+              "period_ratio": 2.682805,
+              "a_inner_au": 0.044757,
+              "a_outer_au": 0.086414,
+              "mutual_hill_au": 0.001384,
+              "delta_hill": 30.088,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.3176,
+              "super_period_5_4_d": null
+            },
+            {
+              "pair": "p2-p3",
+              "period_ratio": 1.252982,
+              "a_inner_au": 0.086414,
+              "a_outer_au": 0.100434,
+              "mutual_hill_au": 0.002193,
+              "delta_hill": 6.393,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.075,
+              "super_period_5_4_d": 928.13
+            }
+          ],
+          "petit_2020_3planet": {
+            "delta_12": 0.4821,
+            "delta_23": 0.1396,
+            "delta_tot_a3": 0.5544,
+            "petit2020_overlap_delta_ov": 0.1195,
+            "margin_ratio_delta_over_ov": 4.641,
+            "petit2020_circular_outside_overlap": true,
+            "fabrycky2014_sum_delta_h": 36.48,
+            "fabrycky2014_gt18_pass": true
+          },
+          "amd_stability_grid": [
+            {
+              "e_init": 0.0,
+              "beta_amd_max": 0.0,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.02,
+              "beta_amd_max": 0.0826,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.04,
+              "beta_amd_max": 0.3304,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.06,
+              "beta_amd_max": 0.7438,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.08,
+              "beta_amd_max": 1.3232,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.1,
+              "beta_amd_max": 2.0694,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.15,
+              "beta_amd_max": 4.671,
+              "amd_stable_lt1": false
+            }
+          ]
+        },
+        "Chen_Kipping_2017__Mstar_0.950": {
+          "pairs": [
+            {
+              "pair": "p1-p2",
+              "period_ratio": 2.682805,
+              "a_inner_au": 0.042583,
+              "a_outer_au": 0.082218,
+              "mutual_hill_au": 0.001384,
+              "delta_hill": 28.627,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.3176,
+              "super_period_5_4_d": null
+            },
+            {
+              "pair": "p2-p3",
+              "period_ratio": 1.252982,
+              "a_inner_au": 0.082218,
+              "a_outer_au": 0.095557,
+              "mutual_hill_au": 0.002193,
+              "delta_hill": 6.083,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.075,
+              "super_period_5_4_d": 928.13
+            }
+          ],
+          "petit_2020_3planet": {
+            "delta_12": 0.4821,
+            "delta_23": 0.1396,
+            "delta_tot_a3": 0.5544,
+            "petit2020_overlap_delta_ov": 0.124,
+            "margin_ratio_delta_over_ov": 4.471,
+            "petit2020_circular_outside_overlap": true,
+            "fabrycky2014_sum_delta_h": 34.71,
+            "fabrycky2014_gt18_pass": true
+          },
+          "amd_stability_grid": [
+            {
+              "e_init": 0.0,
+              "beta_amd_max": 0.0,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.02,
+              "beta_amd_max": 0.0826,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.04,
+              "beta_amd_max": 0.3304,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.06,
+              "beta_amd_max": 0.7438,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.08,
+              "beta_amd_max": 1.3232,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.1,
+              "beta_amd_max": 2.0694,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.15,
+              "beta_amd_max": 4.671,
+              "amd_stable_lt1": false
+            }
+          ]
+        },
+        "Otegi_2020_rocky_inner__Mstar_1.103": {
+          "pairs": [
+            {
+              "pair": "p1-p2",
+              "period_ratio": 2.682805,
+              "a_inner_au": 0.044757,
+              "a_outer_au": 0.086414,
+              "mutual_hill_au": 0.00148,
+              "delta_hill": 28.155,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.3176,
+              "super_period_5_4_d": null
+            },
+            {
+              "pair": "p2-p3",
+              "period_ratio": 1.252982,
+              "a_inner_au": 0.086414,
+              "a_outer_au": 0.100434,
+              "mutual_hill_au": 0.002251,
+              "delta_hill": 6.227,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.075,
+              "super_period_5_4_d": 928.13
+            }
+          ],
+          "petit_2020_3planet": {
+            "delta_12": 0.4821,
+            "delta_23": 0.1396,
+            "delta_tot_a3": 0.5544,
+            "petit2020_overlap_delta_ov": 0.1245,
+            "margin_ratio_delta_over_ov": 4.452,
+            "petit2020_circular_outside_overlap": true,
+            "fabrycky2014_sum_delta_h": 34.38,
+            "fabrycky2014_gt18_pass": true
+          },
+          "amd_stability_grid": [
+            {
+              "e_init": 0.0,
+              "beta_amd_max": 0.0,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.02,
+              "beta_amd_max": 0.0871,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.04,
+              "beta_amd_max": 0.3486,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.06,
+              "beta_amd_max": 0.7847,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.08,
+              "beta_amd_max": 1.3961,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.1,
+              "beta_amd_max": 2.1833,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.15,
+              "beta_amd_max": 4.9281,
+              "amd_stable_lt1": false
+            }
+          ]
+        },
+        "Otegi_2020_rocky_inner__Mstar_0.950": {
+          "pairs": [
+            {
+              "pair": "p1-p2",
+              "period_ratio": 2.682805,
+              "a_inner_au": 0.042583,
+              "a_outer_au": 0.082218,
+              "mutual_hill_au": 0.00148,
+              "delta_hill": 26.788,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.3176,
+              "super_period_5_4_d": null
+            },
+            {
+              "pair": "p2-p3",
+              "period_ratio": 1.252982,
+              "a_inner_au": 0.082218,
+              "a_outer_au": 0.095557,
+              "mutual_hill_au": 0.002251,
+              "delta_hill": 5.925,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.075,
+              "super_period_5_4_d": 928.13
+            }
+          ],
+          "petit_2020_3planet": {
+            "delta_12": 0.4821,
+            "delta_23": 0.1396,
+            "delta_tot_a3": 0.5544,
+            "petit2020_overlap_delta_ov": 0.1293,
+            "margin_ratio_delta_over_ov": 4.289,
+            "petit2020_circular_outside_overlap": true,
+            "fabrycky2014_sum_delta_h": 32.71,
+            "fabrycky2014_gt18_pass": true
+          },
+          "amd_stability_grid": [
+            {
+              "e_init": 0.0,
+              "beta_amd_max": 0.0,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.02,
+              "beta_amd_max": 0.0871,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.04,
+              "beta_amd_max": 0.3486,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.06,
+              "beta_amd_max": 0.7847,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.08,
+              "beta_amd_max": 1.3961,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.1,
+              "beta_amd_max": 2.1833,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.15,
+              "beta_amd_max": 4.9281,
+              "amd_stable_lt1": false
+            }
+          ]
+        },
+        "Heavy_2x_Otegi_stress__Mstar_1.103": {
+          "pairs": [
+            {
+              "pair": "p1-p2",
+              "period_ratio": 2.682805,
+              "a_inner_au": 0.044757,
+              "a_outer_au": 0.086414,
+              "mutual_hill_au": 0.001864,
+              "delta_hill": 22.346,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.3176,
+              "super_period_5_4_d": null
+            },
+            {
+              "pair": "p2-p3",
+              "period_ratio": 1.252982,
+              "a_inner_au": 0.086414,
+              "a_outer_au": 0.100434,
+              "mutual_hill_au": 0.002837,
+              "delta_hill": 4.942,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.075,
+              "super_period_5_4_d": 928.13
+            }
+          ],
+          "petit_2020_3planet": {
+            "delta_12": 0.4821,
+            "delta_23": 0.1396,
+            "delta_tot_a3": 0.5544,
+            "petit2020_overlap_delta_ov": 0.1481,
+            "margin_ratio_delta_over_ov": 3.744,
+            "petit2020_circular_outside_overlap": true,
+            "fabrycky2014_sum_delta_h": 27.29,
+            "fabrycky2014_gt18_pass": true
+          },
+          "amd_stability_grid": [
+            {
+              "e_init": 0.0,
+              "beta_amd_max": 0.0,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.02,
+              "beta_amd_max": 0.0871,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.04,
+              "beta_amd_max": 0.3486,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.06,
+              "beta_amd_max": 0.7847,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.08,
+              "beta_amd_max": 1.3961,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.1,
+              "beta_amd_max": 2.1833,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.15,
+              "beta_amd_max": 4.9281,
+              "amd_stable_lt1": false
+            }
+          ]
+        },
+        "Heavy_2x_Otegi_stress__Mstar_0.950": {
+          "pairs": [
+            {
+              "pair": "p1-p2",
+              "period_ratio": 2.682805,
+              "a_inner_au": 0.042583,
+              "a_outer_au": 0.082218,
+              "mutual_hill_au": 0.001864,
+              "delta_hill": 21.261,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.3176,
+              "super_period_5_4_d": null
+            },
+            {
+              "pair": "p2-p3",
+              "period_ratio": 1.252982,
+              "a_inner_au": 0.082218,
+              "a_outer_au": 0.095557,
+              "mutual_hill_au": 0.002837,
+              "delta_hill": 4.702,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.075,
+              "super_period_5_4_d": 928.13
+            }
+          ],
+          "petit_2020_3planet": {
+            "delta_12": 0.4821,
+            "delta_23": 0.1396,
+            "delta_tot_a3": 0.5544,
+            "petit2020_overlap_delta_ov": 0.1537,
+            "margin_ratio_delta_over_ov": 3.607,
+            "petit2020_circular_outside_overlap": true,
+            "fabrycky2014_sum_delta_h": 25.96,
+            "fabrycky2014_gt18_pass": true
+          },
+          "amd_stability_grid": [
+            {
+              "e_init": 0.0,
+              "beta_amd_max": 0.0,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.02,
+              "beta_amd_max": 0.0871,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.04,
+              "beta_amd_max": 0.3486,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.06,
+              "beta_amd_max": 0.7847,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.08,
+              "beta_amd_max": 1.3961,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.1,
+              "beta_amd_max": 2.1833,
+              "amd_stable_lt1": false
+            },
+            {
+              "e_init": 0.15,
+              "beta_amd_max": 4.9281,
+              "amd_stable_lt1": false
+            }
+          ]
+        }
+      },
+      "ttv_nbody_4yr_audit_M1p103": {
+        "n_obs_transits": 8,
+        "obs_rms_lin_min": 20.12,
+        "obs_chi2_linear_null": 38.13,
+        "analytic_5_4_super_period_d": 928.13,
+        "circular_5_4_model": {
+          "2p_chi2": 84.66,
+          "2p_rms_min": 31.7,
+          "2p_sim_ttv_amp_min": 60.42,
+          "3p_chi2": 85.62,
+          "3p_rms_min": 31.87,
+          "max_inner_planet_ttv_perturbation_min": 0.2636,
+          "symplectic_max_dE_over_E": 6.44e-09
+        },
+        "free_ecc_5_4_nbody_fit": {
+          "fitted_m_02_me": 2.35,
+          "fitted_m_02_scale_vs_otegi": 0.3,
+          "fitted_e_free_02": 0.0173,
+          "fitted_omega_02_deg": -76.9,
+          "2p_chi2": 0.26,
+          "2p_chi2_red_dof5": 0.052,
+          "2p_rms_min": 1.86,
+          "2p_sim_ttv_amp_min": 27.42,
+          "3p_chi2": 0.26,
+          "3p_rms_min": 1.91,
+          "delta_chi2_vs_linear_null": 37.87,
+          "max_inner_planet_ttv_perturbation_min": 0.2581,
+          "obs_r_lin_min": [
+            32.75,
+            25.47,
+            13.52,
+            -20.55,
+            -19.78,
+            -20.75,
+            7.04,
+            6.49
+          ],
+          "sim_3p_r_lin_min": [
+            32.71,
+            24.16,
+            17.86,
+            -22.52,
+            -20.86,
+            -18.93,
+            7.35,
+            5.96
+          ],
+          "symplectic_max_dE_over_E": 6.951e-09
+        },
+        "inner_3p293d_candidate_own_ttv": {
+          "predicted_ttv_rms_min": 0.0254,
+          "predicted_ttv_max_abs_min": 0.0478,
+          "bls_linear_stacking_coherent": true
+        }
+      },
+      "ttv_nbody_4yr_audit_M0p95": {
+        "n_obs_transits": 8,
+        "obs_rms_lin_min": 20.12,
+        "obs_chi2_linear_null": 38.13,
+        "analytic_5_4_super_period_d": 928.13,
+        "circular_5_4_model": {
+          "2p_chi2": 126.03,
+          "2p_rms_min": 38.23,
+          "2p_sim_ttv_amp_min": 69.3,
+          "3p_chi2": 129.83,
+          "3p_rms_min": 38.78,
+          "max_inner_planet_ttv_perturbation_min": 0.7361,
+          "symplectic_max_dE_over_E": 6.398e-09
+        },
+        "free_ecc_5_4_nbody_fit": {
+          "fitted_m_02_me": 2.35,
+          "fitted_m_02_scale_vs_otegi": 0.3,
+          "fitted_e_free_02": 0.017,
+          "fitted_omega_02_deg": -82.2,
+          "2p_chi2": 0.3,
+          "2p_chi2_red_dof5": 0.061,
+          "2p_rms_min": 2.08,
+          "2p_sim_ttv_amp_min": 27.13,
+          "3p_chi2": 0.31,
+          "3p_rms_min": 2.15,
+          "delta_chi2_vs_linear_null": 37.82,
+          "max_inner_planet_ttv_perturbation_min": 0.3303,
+          "obs_r_lin_min": [
+            32.75,
+            25.47,
+            13.52,
+            -20.55,
+            -19.78,
+            -20.75,
+            7.04,
+            6.49
+          ],
+          "sim_3p_r_lin_min": [
+            32.07,
+            24.42,
+            18.59,
+            -22.7,
+            -20.94,
+            -18.9,
+            6.83,
+            7.16
+          ],
+          "symplectic_max_dE_over_E": 6.416e-09
+        },
+        "inner_3p293d_candidate_own_ttv": {
+          "predicted_ttv_rms_min": 0.0294,
+          "predicted_ttv_max_abs_min": 0.0545,
+          "bls_linear_stacking_coherent": true
+        }
+      },
+      "nbody_1e5_orbit_stability_grid": [
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.0,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.003,
+            0.0083,
+            0.0084
+          ],
+          "max_da_frac_by_planet": [
+            4e-05,
+            0.00088,
+            0.00085
+          ],
+          "symplectic_max_dE_over_E": 3.131e-06,
+          "wall_s": 8.09
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.02,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0215,
+            0.0345,
+            0.033
+          ],
+          "max_da_frac_by_planet": [
+            0.0001,
+            0.00182,
+            0.00192
+          ],
+          "symplectic_max_dE_over_E": 2.101e-05,
+          "wall_s": 1.39
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.04,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0415,
+            0.0635,
+            0.0605
+          ],
+          "max_da_frac_by_planet": [
+            0.00016,
+            0.00427,
+            0.00467
+          ],
+          "symplectic_max_dE_over_E": 4.222e-05,
+          "wall_s": 1.68
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.06,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 51491.5,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.0621,
+            0.1197,
+            0.1427
+          ],
+          "max_da_frac_by_planet": [
+            0.00065,
+            0.16215,
+            0.13518
+          ],
+          "symplectic_max_dE_over_E": 7.012e-05,
+          "wall_s": 0.9
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.08,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 579.6,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.0811,
+            0.0966,
+            0.1015
+          ],
+          "max_da_frac_by_planet": [
+            0.00021,
+            0.14515,
+            0.12461
+          ],
+          "symplectic_max_dE_over_E": 6.826e-05,
+          "wall_s": 0.01
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.1,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 42.8,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.1001,
+            0.0929,
+            0.0818
+          ],
+          "max_da_frac_by_planet": [
+            5e-05,
+            0.02769,
+            0.02949
+          ],
+          "symplectic_max_dE_over_E": 1.078e-05,
+          "wall_s": 0.0
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.15,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 820.0,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_LARGE_DRIFT",
+          "max_ecc_by_planet": [
+            0.152,
+            0.553,
+            0.2439
+          ],
+          "max_da_frac_by_planet": [
+            0.00113,
+            1.15121,
+            0.10889
+          ],
+          "symplectic_max_dE_over_E": 0.02682,
+          "wall_s": 0.01
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.0,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.003,
+            0.0091,
+            0.0092
+          ],
+          "max_da_frac_by_planet": [
+            5e-05,
+            0.00104,
+            0.001
+          ],
+          "symplectic_max_dE_over_E": 3.161e-06,
+          "wall_s": 1.6
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.02,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0215,
+            0.0351,
+            0.0336
+          ],
+          "max_da_frac_by_planet": [
+            0.0001,
+            0.00204,
+            0.00214
+          ],
+          "symplectic_max_dE_over_E": 2.1e-05,
+          "wall_s": 2.07
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.04,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0417,
+            0.064,
+            0.0608
+          ],
+          "max_da_frac_by_planet": [
+            0.00017,
+            0.00469,
+            0.00505
+          ],
+          "symplectic_max_dE_over_E": 4.243e-05,
+          "wall_s": 1.57
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.06,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0643,
+            0.1782,
+            0.1946
+          ],
+          "max_da_frac_by_planet": [
+            0.00145,
+            0.09706,
+            0.13748
+          ],
+          "symplectic_max_dE_over_E": 8.314e-05,
+          "wall_s": 2.15
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.08,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 2.0,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_da_frac_by_planet": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "symplectic_max_dE_over_E": 0.0,
+          "wall_s": 0.0
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.1,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 230.0,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_LARGE_DRIFT",
+          "max_ecc_by_planet": [
+            0.1006,
+            0.161,
+            0.0834
+          ],
+          "max_da_frac_by_planet": [
+            0.00014,
+            0.20211,
+            0.12535
+          ],
+          "symplectic_max_dE_over_E": 0.0001078,
+          "wall_s": 0.01
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            3.364,
+            7.0,
+            7.25
+          ],
+          "e_init": 0.15,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 908.2,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.1516,
+            0.1504,
+            0.2103
+          ],
+          "max_da_frac_by_planet": [
+            0.00063,
+            0.12714,
+            0.10786
+          ],
+          "symplectic_max_dE_over_E": 0.002326,
+          "wall_s": 0.02
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.0,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.003,
+            0.0088,
+            0.0088
+          ],
+          "max_da_frac_by_planet": [
+            4e-05,
+            0.00098,
+            0.00093
+          ],
+          "symplectic_max_dE_over_E": 3.792e-06,
+          "wall_s": 1.28
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.02,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0215,
+            0.0347,
+            0.0333
+          ],
+          "max_da_frac_by_planet": [
+            0.0001,
+            0.00195,
+            0.00204
+          ],
+          "symplectic_max_dE_over_E": 2.554e-05,
+          "wall_s": 1.63
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.04,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0416,
+            0.0635,
+            0.0605
+          ],
+          "max_da_frac_by_planet": [
+            0.00015,
+            0.00458,
+            0.00497
+          ],
+          "symplectic_max_dE_over_E": 5.197e-05,
+          "wall_s": 1.92
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.06,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 45460.8,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.062,
+            0.1284,
+            0.1526
+          ],
+          "max_da_frac_by_planet": [
+            0.001,
+            0.05932,
+            0.07727
+          ],
+          "symplectic_max_dE_over_E": 8.549e-05,
+          "wall_s": 0.77
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.08,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 10.0,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_LARGE_DRIFT",
+          "max_ecc_by_planet": [
+            0.08,
+            0.3891,
+            0.0
+          ],
+          "max_da_frac_by_planet": [
+            0.00024,
+            0.75698,
+            0.0
+          ],
+          "symplectic_max_dE_over_E": 0.02131,
+          "wall_s": 0.0
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.1,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 93.8,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.1004,
+            0.0947,
+            0.0792
+          ],
+          "max_da_frac_by_planet": [
+            7e-05,
+            0.03785,
+            0.03948
+          ],
+          "symplectic_max_dE_over_E": 2.223e-05,
+          "wall_s": 0.0
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.15,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 692.8,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.1509,
+            0.1502,
+            0.2591
+          ],
+          "max_da_frac_by_planet": [
+            0.00065,
+            0.17074,
+            0.11533
+          ],
+          "symplectic_max_dE_over_E": 0.009698,
+          "wall_s": 0.02
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.0,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.003,
+            0.0095,
+            0.0096
+          ],
+          "max_da_frac_by_planet": [
+            5e-05,
+            0.00115,
+            0.0011
+          ],
+          "symplectic_max_dE_over_E": 3.801e-06,
+          "wall_s": 2.19
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.02,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0215,
+            0.0353,
+            0.0339
+          ],
+          "max_da_frac_by_planet": [
+            0.0001,
+            0.00219,
+            0.00228
+          ],
+          "symplectic_max_dE_over_E": 2.554e-05,
+          "wall_s": 1.54
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.04,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0416,
+            0.0638,
+            0.0608
+          ],
+          "max_da_frac_by_planet": [
+            0.00016,
+            0.005,
+            0.00548
+          ],
+          "symplectic_max_dE_over_E": 5.181e-05,
+          "wall_s": 1.66
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.06,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0627,
+            0.1947,
+            0.2167
+          ],
+          "max_da_frac_by_planet": [
+            0.00114,
+            0.1202,
+            0.18315
+          ],
+          "symplectic_max_dE_over_E": 0.0001066,
+          "wall_s": 1.8
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.08,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 32.8,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.0801,
+            0.0029,
+            0.1061
+          ],
+          "max_da_frac_by_planet": [
+            4e-05,
+            0.15491,
+            0.13116
+          ],
+          "symplectic_max_dE_over_E": 7.221e-06,
+          "wall_s": 0.0
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.1,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 1237.1,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_CLOSE_ENCOUNTER",
+          "max_ecc_by_planet": [
+            0.1016,
+            0.1425,
+            0.1627
+          ],
+          "max_da_frac_by_planet": [
+            0.00036,
+            0.19888,
+            0.15752
+          ],
+          "symplectic_max_dE_over_E": 9.684e-05,
+          "wall_s": 0.02
+        },
+        {
+          "prior": "Otegi_2020_rocky_inner",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            5.065,
+            7.584,
+            7.836
+          ],
+          "e_init": 0.15,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 1450.0,
+          "stable_1e5_orbits": false,
+          "outcome": "UNSTABLE_LARGE_DRIFT",
+          "max_ecc_by_planet": [
+            0.1517,
+            0.6455,
+            0.1984
+          ],
+          "max_da_frac_by_planet": [
+            0.00043,
+            0.08922,
+            0.08405
+          ],
+          "symplectic_max_dE_over_E": 0.1924,
+          "wall_s": 0.01
+        },
+        {
+          "prior": "Heavy_2x_Otegi_stress",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            10.13,
+            15.169,
+            15.672
+          ],
+          "e_init": 0.0,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0031,
+            0.0126,
+            0.0127
+          ],
+          "max_da_frac_by_planet": [
+            8e-05,
+            0.002,
+            0.00191
+          ],
+          "symplectic_max_dE_over_E": 3.966e-06,
+          "wall_s": 1.51
+        },
+        {
+          "prior": "Heavy_2x_Otegi_stress",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            10.13,
+            15.169,
+            15.672
+          ],
+          "e_init": 0.02,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0216,
+            0.0378,
+            0.0363
+          ],
+          "max_da_frac_by_planet": [
+            0.00014,
+            0.00329,
+            0.0034
+          ],
+          "symplectic_max_dE_over_E": 2.557e-05,
+          "wall_s": 1.93
+        },
+        {
+          "prior": "Heavy_2x_Otegi_stress",
+          "m_star_msun": 1.103,
+          "masses_me": [
+            10.13,
+            15.169,
+            15.672
+          ],
+          "e_init": 0.05,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.056,
+            0.182,
+            0.2174
+          ],
+          "max_da_frac_by_planet": [
+            0.00237,
+            0.10589,
+            0.14948
+          ],
+          "symplectic_max_dE_over_E": 7.851e-05,
+          "wall_s": 1.51
+        },
+        {
+          "prior": "Heavy_2x_Otegi_stress",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            10.13,
+            15.169,
+            15.672
+          ],
+          "e_init": 0.0,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0031,
+            0.0136,
+            0.0137
+          ],
+          "max_da_frac_by_planet": [
+            9e-05,
+            0.00227,
+            0.00217
+          ],
+          "symplectic_max_dE_over_E": 4.041e-06,
+          "wall_s": 2.14
+        },
+        {
+          "prior": "Heavy_2x_Otegi_stress",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            10.13,
+            15.169,
+            15.672
+          ],
+          "e_init": 0.02,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0216,
+            0.0386,
+            0.0373
+          ],
+          "max_da_frac_by_planet": [
+            0.00015,
+            0.00374,
+            0.00385
+          ],
+          "symplectic_max_dE_over_E": 2.553e-05,
+          "wall_s": 1.49
+        },
+        {
+          "prior": "Heavy_2x_Otegi_stress",
+          "m_star_msun": 0.95,
+          "masses_me": [
+            10.13,
+            15.169,
+            15.672
+          ],
+          "e_init": 0.05,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0569,
+            0.1868,
+            0.1914
+          ],
+          "max_da_frac_by_planet": [
+            0.00584,
+            0.0943,
+            0.12846
+          ],
+          "symplectic_max_dE_over_E": 7.319e-05,
+          "wall_s": 1.44
+        }
+      ],
+      "dynamical_verdict": "DYNAMICALLY_STABLE_LOW_E_AND_TTV_CONSISTENT",
+      "verdict_summary": "TOI-4647 3-planet architecture (3.293d + 8.835d + 11.070d) is STRICTLY STABLE over 10^5 inner orbits (~901.6 yr) for compact low-eccentricity orbits (e <= 0.04 under both Chen&Kipping and Otegi rocky/volatile priors and both M*=1.103 & 0.95 M_sun), while the tight 5:4 outer pair (P3/P2 = 1.2530, Delta_H = 6.227) enforces a sharp physical eccentricity ceiling near e_cross = 0.075 (high-e >= 0.08 rapidly destabilizes). Crucially, the 5:4 pair has analytic super-period P_super = 928.13 d and our 3-planet N-body integration NATURALLY reproduces archival TESS's 8 measured S42/S43/S57/S84 TOI-4647.01 TTVs (chi2 drops 38.13 -> 0.26, RMS 20.12 -> 1.91 min at modest e_free=0.0173). Adding the inner 3.293 d 1.65 R_E candidate perturbs TOI-4647.01 TTVs by only 0.2581 min and undergoes only 0.0478 min max TTV itself (fully consistent with coherent linear BLS stacking); predicted inner RV K = 1.354-2.253 m/s."
+    },
+    "toi6284": {
+      "tic": 286763141,
+      "st_rad_rsun": 0.47,
+      "st_mass_msun": 0.465272,
+      "st_teff_k": 3548,
+      "planets": [
+        {
+          "name": "TOI-6284.01",
+          "P_d": 3.4475935,
+          "T0_bjd": 2460035.841876,
+          "R_re": 0.8305,
+          "obs_dur_h": 1.731,
+          "depth_ppm": 320.0
+        },
+        {
+          "name": "TOI-6284_c_cand",
+          "P_d": 7.349284,
+          "T0_bjd": 2458551.87182,
+          "R_re": 1.19,
+          "obs_dur_h": 1.378,
+          "depth_ppm": 542.6
+        }
+      ],
+      "transit_duration_coplanarity": [
+        {
+          "planet": "TOI-6284.01",
+          "obs_dur_h": 1.731,
+          "circ_eq_dur_h": 1.691,
+          "implied_b": 0.0,
+          "keplerian_physical_dur_ok": true
+        },
+        {
+          "planet": "TOI-6284_c_cand",
+          "obs_dur_h": 1.378,
+          "circ_eq_dur_h": 2.191,
+          "implied_b": 0.777,
+          "keplerian_physical_dur_ok": true
+        }
+      ],
+      "mass_priors_me": {
+        "Chen_Kipping_2017": [
+          0.5,
+          1.811
+        ],
+        "Otegi_2020_rocky": [
+          0.474,
+          1.64
+        ]
+      },
+      "predicted_rv_semi_amplitudes": [
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.465272,
+          "planets": [
+            {
+              "name": "TOI-6284.01",
+              "P_d": 3.4475935,
+              "R_re": 0.8305,
+              "M_me": 0.5,
+              "K_rv_ms": 0.352
+            },
+            {
+              "name": "TOI-6284_c_cand",
+              "P_d": 7.349284,
+              "R_re": 1.19,
+              "M_me": 1.811,
+              "K_rv_ms": 0.992
+            }
+          ]
+        },
+        {
+          "prior": "Otegi_2020_rocky",
+          "m_star_msun": 0.465272,
+          "planets": [
+            {
+              "name": "TOI-6284.01",
+              "P_d": 3.4475935,
+              "R_re": 0.8305,
+              "M_me": 0.474,
+              "K_rv_ms": 0.334
+            },
+            {
+              "name": "TOI-6284_c_cand",
+              "P_d": 7.349284,
+              "R_re": 1.19,
+              "M_me": 1.64,
+              "K_rv_ms": 0.898
+            }
+          ]
+        }
+      ],
+      "analytic_stability": {
+        "Chen_Kipping_2017": {
+          "pairs": [
+            {
+              "pair": "p1-p2",
+              "period_ratio": 2.131714,
+              "a_inner_au": 0.034608,
+              "a_outer_au": 0.057324,
+              "mutual_hill_au": 0.000785,
+              "delta_hill": 28.952,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.2471,
+              "super_period_5_4_d": null
+            }
+          ],
+          "petit_2020_3planet": null,
+          "amd_stability_grid": [
+            {
+              "e_init": 0.0,
+              "beta_amd_max": 0.0,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.02,
+              "beta_amd_max": 0.0081,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.04,
+              "beta_amd_max": 0.0324,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.06,
+              "beta_amd_max": 0.073,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.08,
+              "beta_amd_max": 0.1299,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.1,
+              "beta_amd_max": 0.2032,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.15,
+              "beta_amd_max": 0.4587,
+              "amd_stable_lt1": true
+            }
+          ]
+        },
+        "Otegi_2020_rocky": {
+          "pairs": [
+            {
+              "pair": "p1-p2",
+              "period_ratio": 2.131714,
+              "a_inner_au": 0.034608,
+              "a_outer_au": 0.057324,
+              "mutual_hill_au": 0.000762,
+              "delta_hill": 29.825,
+              "gladman_2sqrt3_limit": 3.464,
+              "gladman_circular_stable": true,
+              "orbit_crossing_e_limit": 0.2471,
+              "super_period_5_4_d": null
+            }
+          ],
+          "petit_2020_3planet": null,
+          "amd_stability_grid": [
+            {
+              "e_init": 0.0,
+              "beta_amd_max": 0.0,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.02,
+              "beta_amd_max": 0.008,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.04,
+              "beta_amd_max": 0.0318,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.06,
+              "beta_amd_max": 0.0717,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.08,
+              "beta_amd_max": 0.1275,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.1,
+              "beta_amd_max": 0.1994,
+              "amd_stable_lt1": true
+            },
+            {
+              "e_init": 0.15,
+              "beta_amd_max": 0.45,
+              "amd_stable_lt1": true
+            }
+          ]
+        }
+      },
+      "nbody_1e5_orbit_stability_grid": [
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.465272,
+          "masses_me": [
+            0.5,
+            1.811
+          ],
+          "e_init": 0.0,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.003,
+            0.0002
+          ],
+          "max_da_frac_by_planet": [
+            3e-05,
+            2e-05
+          ],
+          "symplectic_max_dE_over_E": 2.776e-06,
+          "wall_s": 0.88
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.465272,
+          "masses_me": [
+            0.5,
+            1.811
+          ],
+          "e_init": 0.05,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.0514,
+            0.0501
+          ],
+          "max_da_frac_by_planet": [
+            0.0002,
+            4e-05
+          ],
+          "symplectic_max_dE_over_E": 5.353e-05,
+          "wall_s": 1.37
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.465272,
+          "masses_me": [
+            0.5,
+            1.811
+          ],
+          "e_init": 0.1,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.1013,
+            0.1001
+          ],
+          "max_da_frac_by_planet": [
+            0.00039,
+            6e-05
+          ],
+          "symplectic_max_dE_over_E": 0.0001288,
+          "wall_s": 1.44
+        },
+        {
+          "prior": "Chen_Kipping_2017",
+          "m_star_msun": 0.465272,
+          "masses_me": [
+            0.5,
+            1.811
+          ],
+          "e_init": 0.15,
+          "n_orbits_target": 100000,
+          "survived_inner_orbits": 100000.0,
+          "stable_1e5_orbits": true,
+          "outcome": "STABLE_1E5_ORBITS",
+          "max_ecc_by_planet": [
+            0.1513,
+            0.1502
+          ],
+          "max_da_frac_by_planet": [
+            0.00075,
+            0.00011
+          ],
+          "symplectic_max_dE_over_E": 0.0002373,
+          "wall_s": 0.92
+        }
+      ],
+      "dynamical_verdict": "STRICTLY_STABLE_ALL_E_UP_TO_0P15",
+      "verdict_summary": "TOI-6284 2-planet M-dwarf system (3.448d 0.83 R_E + 7.349d 1.19 R_E, P2/P1 = 2.1317) is widely separated (Delta_H = 28.952 >> 3.464) and strictly stable across ALL e = 0.00..0.15 over 10^5 orbits (~944 yr); predicted RV K = 0.352 m/s (.01) and 0.992 m/s (7.349 d Earth sibling)."
+    }
+  },
+  "automated_vetting_checks": {
+    "suite_version": "automated-vetting-1.0.0",
+    "all_pass": true,
+    "checks": {
+      "raw_sap_parity": {
+        "pass": true,
+        "status": "PASS",
+        "metric": {
+          "sap_snr": 8.94537457952635,
+          "sap_depth_ppm": 201.70256719013645,
+          "n_epochs_sap": 27,
+          "pdcsap_snr": 9.430967921607307,
+          "pdcsap_depth_ppm": 208.7719173746256,
+          "sap_over_pdc_depth_ratio_crowd_corrected": 0.9686529308031022,
+          "pdcsap_shoulder_z": 1.5551214414972647,
+          "sap_shoulder_z": 1.5441423999882098
+        },
+        "note": "raw SAP reproduces the processed-flux signal"
+      },
+      "pointing_dipole_conservation": {
+        "pass": true,
+        "status": "PASS",
+        "metric": {
+          "dipole_ratio_sumneg_over_sumpos": 0.0,
+          "sum_pos": 0.0,
+          "sum_neg": 0.0,
+          "n_sig_pixels": 0,
+          "total_stamp_z": 1.0880181682861485,
+          "pos_corr_z": {
+            "pc1": 0.20214352291977025,
+            "pc2": 0.5567398532442077
+          },
+          "n_null_epochs": 40,
+          "pixel_signal_weak": true
+        },
+        "note": "pixel signal below per-pixel significance (dipole test weak); POS_CORR clean"
+      },
+      "time_scale_tcb_tdb": {
+        "pass": true,
+        "status": "VACUOUS",
+        "metric": {
+          "self_test_shift_s_at_JD2457000": 18.561572822713245
+        },
+        "note": "no Gaia epoch times in dossier"
+      },
+      "exposure_dedup_no_double_count": {
+        "pass": true,
+        "status": "VACUOUS",
+        "metric": {},
+        "note": "no RVs or declared likelihood terms"
+      },
+      "fp64_origin_fp32_deficit_contract": {
+        "pass": true,
+        "status": "PASS",
+        "metric": {
+          "tau_reconstruction_max_err_s": 0.00514984130859375,
+          "naive_fp32_abs_time_err_s": 10793.345600366592,
+          "deficit_fp32_parity_ppm": 0.00022429880175423023
+        },
+        "note": "FP64 origin + FP32 deficit contract holds"
+      },
+      "odd_even_and_secondary": {
+        "pass": true,
+        "status": "PASS",
+        "metric": {
+          "beta_red_noise": 1.3944110885262002,
+          "t12_over_t14": 0.2,
+          "depth_odd_ppm": 219.91043737191185,
+          "depth_even_ppm": 191.79235146279345,
+          "z_odd_even": 0.4455232737991533,
+          "secondary_depth_ppm": -78.25240421318867,
+          "z_secondary": -2.613456501463298
+        },
+        "note": "no odd/even or secondary signal"
+      },
+      "multi_sector_stationarity": {
+        "pass": true,
+        "status": "PASS",
+        "metric": {
+          "n_epochs": 27,
+          "beta_red_noise": 1.3944110885262002,
+          "n_sectors": 5,
+          "sector_depths_ppm": {
+            "42": 196.71600953308163,
+            "43": 169.298743395165,
+            "57": 209.22711173288758,
+            "70": 183.75299239803022,
+            "84": 279.35422260391823
+          },
+          "sector_chi2": 1.4322016912630144,
+          "sector_dof": 4,
+          "sector_p": 0.8385793420172661,
+          "snr_all": 6.7634057124253175,
+          "loto_min_snr_ratio": 0.9225816429695446
+        },
+        "note": "depth stationary across sectors/epochs; LOTO stable"
+      },
+      "scrambled_ephemeris_null": {
+        "pass": true,
+        "status": "PASS",
+        "metric": {
+          "snr_true": 9.430967921607307,
+          "depth_ppm": 208.7719173746256,
+          "n_null": 200,
+          "p_empirical": 0.004975124378109453,
+          "null_snr_robust_std": 1.3944110885262002,
+          "beta_red_noise": 1.3944110885262002,
+          "snr_true_over_beta": 6.763405712425317,
+          "null_snr_max": 3.2489711916521724
+        },
+        "note": "signal exceeds every scrambled-phase null"
+      },
+      "calibration_tail_bound": {
+        "pass": true,
+        "status": "PASS",
+        "metric": {
+          "fpp_threshold": 0.015,
+          "n_accepted": 420,
+          "n_errors": 2,
+          "binomial_upper_95": 0.01491350931885141,
+          "max_contamination": 0.015,
+          "n_needed_for_threshold_zero_errors": 199,
+          "fpp": 0.0026247896320698433,
+          "fpp_prior_x0p5": 0.00065760917916384,
+          "fpp_prior_x2": 0.010409838077372918,
+          "fpp_worst_prior": 0.010409838077372918
+        },
+        "note": "calibration tail bound and prior sensitivity within threshold"
+      }
+    },
+    "blocking_failures": [],
+    "not_evaluable": [],
+    "beta_red_noise": 1.3944110885262002
+  },
+  "cross_modal_consistency": {
+    "curiosity_tier": "CONSISTENT_STANDARD",
+    "curiosity_score": 1.14,
+    "T_conflict_nats": 0.0,
+    "max_jsd": 0.003532,
+    "conflicting_pairs": [],
+    "novel_signatures": [],
+    "recommended_hypotheses": [
+      "All clean high-SNR modalities agree within standard astrophysical hypothesis space; proceed with standard Bayesian validation FPP/mass inference."
+    ],
+    "plain_english_summary": "CONSISTENT_STANDARD (score=1.1): clean strong domains [2D-TPF, LC] show no inter-modality contradiction (T_conflict=0.00 nats, max JSD=0.004 bits) and no out-of-model raw-SAP residual structure.",
+    "jsd_matrix": {
+      "LC": {
+        "LC": 0.0,
+        "2D-TPF": 0.003532
+      },
+      "2D-TPF": {
+        "2D-TPF": 0.0,
+        "LC": 0.003532
+      }
+    },
+    "max_conflict_jsd": 0.0,
+    "parameter_tensions": {
+      "z_RV_vs_Astrom": 0.0,
+      "z_Depth_TESS_vs_Gaia": 0.0,
+      "z_Flux_vs_TPF_Centroid": 2.5017,
+      "z_Ephemeris_TESS_vs_DR4": 0.0,
+      "z_RV_Reduction_Split": 0.0,
+      "z_Transit_vs_Pulsation_Clock": 0.0
+    },
+    "residual_metrics": {
+      "asymmetry_z": 0.9684,
+      "positive_pulse_z": 0.0,
+      "drift_z": 0.5664,
+      "dark_companion_score": 0.0,
+      "chromatic_beta_cancellation": false,
+      "n_clean_sectors": 5
+    },
+    "strong_clean_domains": [
+      "2D-TPF",
+      "LC"
+    ],
+    "gate_status": {
+      "passed": true,
+      "reason": "clean_and_corroborated",
+      "details": []
+    }
+  },
+  "verdict": {
+    "class": "STATISTICALLY_VALIDATED_RAW",
+    "kills": [],
+    "concerns": [],
+    "missing": [],
+    "FPP_raw": 0.0026247896320698433,
+    "NFPP_raw": 2.721544698279367e-09,
+    "FPP_multiplicity_boosted": 0.00010528090350776786,
+    "mc_upper_95_FPP": 0.003189914650043704,
+    "mc_upper_95_NFPP": 2.932940008753154e-09,
+    "dominating_alternative": "BTP",
+    "dominating_alternative_prob": 0.0015318734631321355,
+    "snr": 7.573805029129135,
+    "depth_ppm": 205.54143725674143
+  },
+  "wall_s": 425.25,
+  "finished_utc": "2026-12-06T03:48:29Z"
+}

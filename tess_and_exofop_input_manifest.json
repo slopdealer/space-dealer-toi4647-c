@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "target": "TIC 303204165 / TOI-4647 inner candidate c (proposed TIC 303204165.03)",
+  "generated_date_utc": "2026-12-06",
+  "data_sources": {
+    "tess_spoc": "Mikulski Archive for Space Telescopes (MAST) TESS SPOC 2-minute light curves and target pixel files",
+    "gaia": "ESA Gaia DR4 archive (source_id 2755335049255477504)",
+    "exofop": "NASA ExoFOP-TESS archive for TIC 303204165"
+  },
+  "tess_spoc_lightcurves": [
+    {
+      "sector": 42,
+      "filename": "tess2021232031932-s0042-0000000303204165-0213-s_lc.fits",
+      "sha256": "9eab3ee3fb2c543ea4cd846806cb8086fcbcb7ef88ffd9abcbe42eaad996717a"
+    },
+    {
+      "sector": 43,
+      "filename": "tess2021258175143-s0043-0000000303204165-0214-s_lc.fits",
+      "sha256": "2f6d74fceb82e841353594e715ad6acfb6d6bc340e1513e0aaf612f56f8eedc9"
+    },
+    {
+      "sector": 57,
+      "filename": "tess2022273165103-s0057-0000000303204165-0245-s_lc.fits",
+      "sha256": "e00b864eaadd9b52590f0c2c6fc7aeb51f17de9debf5414c418532ef08686e7f"
+    },
+    {
+      "sector": 70,
+      "filename": "tess2023263165758-s0070-0000000303204165-0265-s_lc.fits",
+      "sha256": "017e24bfbec8d55f89fc21a9e4f4ea224a8cec3367f090a135aeb42079768518"
+    },
+    {
+      "sector": 84,
+      "filename": "tess2024274222008-s0084-0000000303204165-0281-s_lc.fits",
+      "sha256": "18e5fa8f64e4f03cca93a6841e92a0309a0381e451a63a27c8bcb838305a47b0"
+    }
+  ],
+  "tess_spoc_tpfs": [
+    {
+      "sector": 42,
+      "filename": "tess2021232031932-s0042-0000000303204165-0213-s_tp.fits",
+      "sha256": "3af692d4af14bbef2668bf933229383ebee8c9f091e38a39051a6aa0ea422712"
+    },
+    {
+      "sector": 57,
+      "filename": "tess2022273165103-s0057-0000000303204165-0245-s_tp.fits",
+      "sha256": "986849e2c0b990c990b90c98cabc6ac58db4c97bd260a521a737393e947fc02d"
+    },
+    {
+      "sector": 70,
+      "filename": "tess2023263165758-s0070-0000000303204165-0265-s_tp.fits",
+      "sha256": "6924220aa9ce738133ddf4b8593f54da3deefa3b44203c1e049412e5fca5decc"
+    },
+    {
+      "sector": 84,
+      "filename": "tess2024274222008-s0084-0000000303204165-0281-s_tp.fits",
+      "sha256": "ce70738617e8fff57d0337f12c971a862d25c7f1d1f7785752d2eb1c4903af82"
+    }
+  ],
+  "wiyn_nessi_contrast_curves": [
+    {
+      "filename": "TIC303204165P-sh20220915b.dat",
+      "size_bytes": 2855,
+      "sha256": "cc71d1b121e18f2c786ad058e3dd64e3136b1541928d34c232d24cb0da7a5ce9",
+      "wavelength_nm": 562
+    },
+    {
+      "filename": "TIC303204165P-sh20220915r.dat",
+      "size_bytes": 2855,
+      "sha256": "76d744ac0f4d87d6e32e534daed255e854ac7d76c4dcb2896fb93ff7ffa635a0",
+      "wavelength_nm": 832
+    }
+  ],
+  "exofop_snapshot": {
+    "filename": "exofop_tic_303204165.json",
+    "sha256": "0bf8be54c7c04760a458739880cf545fd9bcfc8c08e63f84087f4dff71ac218d"
+  }
+}
