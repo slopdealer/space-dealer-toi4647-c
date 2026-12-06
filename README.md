@@ -1,16 +1,31 @@
-# TOI-4647 (TIC 303204165) Inner Super-Earth Candidate c: Public Vetting & Reproducibility Archive
+# TOI-4647 c (`TIC 303204165.03`): Uncatalogued Inner Super-Earth Candidate
 
-**Brand:** Space Dealer · Slop Dealer Research Institute  
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24887360-blue?style=flat-square)](https://zenodo.org/records/24887360)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24887359-0f4c81?style=flat-square)](https://doi.org/10.5281/zenodo.24887359)
+[![Paper](https://img.shields.io/badge/Paper-AS--001%20on%20slopdealer.com-111827?style=flat-square)](https://slopdealer.com/research/papers/as-001/)
+[![Program](https://img.shields.io/badge/Program-Space%20Dealer%20Astronomy-0f4c81?style=flat-square)](https://slopdealer.com/research/programs/astronomy/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)](LICENSE)
+
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
-**Paper ID:** `AS-001` (`https://slopdealer.com/research/papers/as-001/`)  
-**Programme Hub:** `https://slopdealer.com/research/programs/astronomy/`  
-**Version:** `1.0.0` (2026-12-06)
+**Paper ID:** `AS-001` | **Permanent Archive:** `10.5281/zenodo.24887360` | **Version:** `1.0.0` (2026-12-06)
 
 ---
 
-## Overview
+## What We Found & Why It Matters
 
-This lightweight reproducibility archive accompanies the announcement and statistical validation of a previously uncatalogued inner super-Earth transit candidate orbiting the bright solar-type thin-disk star **TOI-4647** (`TIC 303204165`, `Gaia DR4 2755335049255477504`, `Tmag = 9.591`, `V = 10.067`, `d = 116.88 pc`), discovered after masking the two known near-5:4 resonant sub-Neptune candidates `TOI-4647.01` (`8.835 d`, `PC`) and `TOI-4647.02` (`11.070 d`, `PC`).
+Orbiting **TOI-4647** (`TIC 303204165`, `Gaia DR4 2755335049255477504`) - a bright, quiet solar-type star (`V = 10.07`, `381` light-years away) already known to host two sub-Neptune candidates near a `5:4` orbital resonance (`8.835 d` and `11.070 d`) - we uncovered a **previously uncatalogued third inner planet candidate (`TOI-4647 c`)** hiding inside 5 sectors of NASA TESS 2-minute photometry.
+
+- **A rocky-to-transitional inner world:** `TOI-4647 c` has a radius of **`1.51 +/- 0.12 R_Earth`** and orbits every **`3.2930656 days`** (`205.5 +/- 27.1 ppm` depth, `SNR = 7.57`), sitting right inside the exoplanet radius valley.
+- **Independent multi-modal vetting passed:** The transit survives raw `SAP` flux verification (`188.5 ppm`, `SNR = 6.58`), blind out-of-sample recovery in Sector `S70` (`SNR = 2.41`, 5-sector stationarity `p = 0.219`), **`12,752:1` 2D pixel localization** on the host star across 4 TPF sectors (`0/4` pointing dipoles), and **6 archival high-resolution imaging observations** (WIYN NESSI, SOAR, SAI, Shane; zero companions detected).
+- **Statistically validated (`FPP = 0.26%`):** Integrating the WIYN NESSI 562/832 nm contrast curves directly into our Bayesian false-positive model yields **`FPP_raw = 0.2625%`** (`95%` upper bound `0.3190%`; `FPP_mult = 0.0105%` with a conservative 3-planet prior).
+- **Prime radial-velocity target:** Because TOI-4647 is bright (`V = 10.07`) and quiet, `TOI-4647 c` produces a predicted RV semi-amplitude of `K ~ 1.17-1.67 m/s` (up to `2.25 m/s` at the upper radius bound), well within reach of `ESPRESSO`, `EXPRES`, `MAROON-X`, or `NEID` to measure its mass and test compact resonant-chain formation.
+
+![TOI-4647 c Multi-Sector TESS Validation Summary](fig1_toi4647_validation.png)
+*Figure 1: Multi-sector TESS phase-folded transit of `TOI-4647 c` (`P = 3.2930656 d`), sector-by-sector depth consistency including blind Sector `S70`, 4-sector 2D TPF pixel localization (`+9.45 nats`, `12,752:1` on target), and high-resolution imaging contrast constraints.*
+
+---
+
+## Verified Discovery & Vetting Summary
 
 | Quantity | Verified Value | Notes |
 | --- | --- | --- |
@@ -33,7 +48,7 @@ This lightweight reproducibility archive accompanies the announcement and statis
 
 ## Archive Contents
 
-Raw TESS FITS binaries are NOT mirrored here to keep this archive lightweight (`< 5 MB`); all 9 public MAST SPOC FITS files and 2 public ExoFOP WIYN NESSI contrast files are indexed by exact filename and SHA-256 hash in `tess_and_exofop_input_manifest.json`.
+Raw TESS FITS binaries are not mirrored here to keep this archive lightweight (`< 5 MB`); all 9 public MAST SPOC FITS files and 2 public ExoFOP WIYN NESSI contrast files are indexed by exact filename and SHA-256 hash in `tess_and_exofop_input_manifest.json`.
 
 - `canonical_toi4647_numbers.json`: Single source of truth for all reconciled stellar, photometric, pixel, SMC, dynamical, kinematic, and novelty numbers.
 - `toi4647_cand_c_vetting_dossier_scrubbed.json`: Full structured multi-modal vetting dossier (path-scrubbed).
@@ -68,4 +83,4 @@ OVERALL_PASS: True | Errors: 0
 2. **Automated check accounting:** `7/7` applicable automated checks pass; `2` checks are not applicable (`N/A`) because neither Gaia epoch astrometry/photometry nor a public RV time series exists for `TIC 303204165`.
 3. **Prior literature:** `Lafarga et al. (2026, MNRAS, RAVEN)` validated `TOI-4647.01` (`8.835 d`) only. No prior catalog record or publication reports the `3.293 d` inner candidate as of `2026-12-06`.
 
-If you use this archive or follow up `TOI-4647`, please cite `CITATION.cff` (Sean Russell, 2026, Space Dealer, Slop Dealer Research Institute).
+If you use this archive or follow up `TOI-4647`, please cite `CITATION.cff` (Sean Russell, 2026, Space Dealer, Slop Dealer Research Institute, DOI `10.5281/zenodo.24887360`).
