@@ -1,4 +1,6 @@
-# TOI-4647 c (`TIC 303204165.03`): Uncatalogued Inner Super-Earth Candidate
+# TOI-4647: a 3.293-day, 1.51 Earth-radius inner transit candidate found by masking two known TESS planet candidates (AS-001)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24887360-blue?style=flat-square)](https://zenodo.org/records/24887360)
 [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24887359-0f4c81?style=flat-square)](https://doi.org/10.5281/zenodo.24887359)
@@ -13,11 +15,11 @@
 
 ## What We Found & Why It Matters
 
-Orbiting **TOI-4647** (`TIC 303204165`, `Gaia DR4 2755335049255477504`) - a bright, quiet solar-type star (`V = 10.07`, `381` light-years away) already known to host two sub-Neptune candidates near a `5:4` orbital resonance (`8.835 d` and `11.070 d`) - we uncovered a **previously uncatalogued third inner planet candidate (`TOI-4647 c`)** hiding inside 5 sectors of NASA TESS 2-minute photometry.
+Orbiting **TOI-4647** (`TIC 303204165`, `Gaia DR4 2755335049255477504`) - a bright, quiet solar-type star (`V = 10.07`, `381` light-years away) already known to host two sub-Neptune candidates near a `5:4` orbital resonance (`8.835 d` and `11.070 d`) - we found a **3.293-day inner transit candidate not reported in ExoFOP or the NASA Exoplanet Archive as of 2026-12-06** hiding inside 5 sectors of NASA TESS 2-minute photometry.
 
 - **A rocky-to-transitional inner world:** `TOI-4647 c` has a radius of **`1.51 +/- 0.12 R_Earth`** and orbits every **`3.2930656 days`** (`205.5 +/- 27.1 ppm` depth, `SNR = 7.57`), sitting right inside the exoplanet radius valley.
-- **Independent multi-modal vetting passed:** The transit survives raw `SAP` flux verification (`188.5 ppm`, `SNR = 6.58`), blind out-of-sample recovery in Sector `S70` (`SNR = 2.41`, 5-sector stationarity `p = 0.219`), **`12,752:1` 2D pixel localization** on the host star across 4 TPF sectors (`0/4` pointing dipoles), and **6 archival high-resolution imaging observations** (WIYN NESSI, SOAR, SAI, Shane; zero companions detected).
-- **Statistically validated (`FPP = 0.26%`):** Integrating the WIYN NESSI 562/832 nm contrast curves directly into our Bayesian false-positive model yields **`FPP_raw = 0.2625%`** (`95%` upper bound `0.3190%`; `FPP_mult = 0.0105%` with a conservative 3-planet prior).
+- **Independent multi-modal vetting passed:** The transit survives raw `SAP` flux verification (`188.5 ppm`, `SNR = 6.58`), a consistent but individually weak depth in held-out Sector `S70` (`SNR = 2.41`, 5-sector stationarity `p = 0.219`), **`12,752:1` 2D pixel localization** on the host star across 4 TPF sectors (`0/4` pointing dipoles), and **6 archival high-resolution imaging observations** (WIYN NESSI, SOAR, SAI, Shane; zero companions detected).
+- **False-positive probability 0.26% over astrophysical scenarios (search false-alarm rate not included):** Integrating the WIYN NESSI 562/832 nm contrast curves directly into our Bayesian false-positive model yields **`FPP_raw = 0.2625%`** (`95%` upper bound `0.3190%`; `FPP_mult = 0.0105%` with a conservative 3-planet prior).
 - **Prime radial-velocity target:** Because TOI-4647 is bright (`V = 10.07`) and quiet, `TOI-4647 c` produces a predicted RV semi-amplitude of `K ~ 1.17-1.67 m/s` (up to `2.25 m/s` at the upper radius bound), well within reach of `ESPRESSO`, `EXPRES`, `MAROON-X`, or `NEID` to measure its mass and test compact resonant-chain formation.
 
 ![TOI-4647 c Multi-Sector TESS Validation Summary](fig1_toi4647_validation.png)
@@ -84,3 +86,7 @@ OVERALL_PASS: True | Errors: 0
 3. **Prior literature:** `Lafarga et al. (2026, MNRAS, RAVEN)` validated `TOI-4647.01` (`8.835 d`) only. No prior catalog record or publication reports the `3.293 d` inner candidate as of `2026-12-06`.
 
 If you use this archive or follow up `TOI-4647`, please cite `CITATION.cff` (Sean Russell, 2026, Space Dealer, Slop Dealer Research Institute, DOI `10.5281/zenodo.24887360`).
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the NASA TESS mission, with data from the Mikulski Archive for Space Telescopes (MAST); the Exoplanet Follow-up Observing Program (ExoFOP), operated by the NASA Exoplanet Science Institute. Earlier designations and papers for individual objects are credited in the tables and notes above.
