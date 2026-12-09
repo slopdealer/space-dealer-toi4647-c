@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this vetting bundle or follow up TOI-4647 inner candidate c, please cite this archive."
 title: "TOI-4647: a 3.293-day, 1.51 Earth-radius inner transit candidate found by masking two known TESS planet candidates (AS-001)"
 type: dataset
-version: "1.0.0"
-date-released: "2026-12-06"
+version: "1.1.0"
+date-released: "2026-12-09"
 license: "MIT"
 url: "https://slopdealer.com/research/papers/as-001/"
 authors:
